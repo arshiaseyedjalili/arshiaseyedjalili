@@ -169,6 +169,7 @@
   <img src="https://img.shields.io/badge/AI-Machine_Learning-161B22?style=flat-square&labelColor=00FFCC&logo=scikitlearn&logoColor=0D1117" alt="Machine Learning" />
   <img src="https://img.shields.io/badge/DL-Deep_Learning-161B22?style=flat-square&labelColor=38BDF8&logo=pytorch&logoColor=0D1117" alt="Deep Learning" />
   <img src="https://img.shields.io/badge/CV-Computer_Vision_%26_XAI-161B22?style=flat-square&labelColor=A78BFA&logo=opencv&logoColor=0D1117" alt="Computer Vision and XAI" />
+  <br />
   <img src="https://img.shields.io/badge/REC-Recommender_Systems-161B22?style=flat-square&labelColor=00FFCC" alt="Recommender Systems" />
   <img src="https://img.shields.io/badge/LLM-RAG_%26_Agentic_AI-161B22?style=flat-square&labelColor=FFB84D" alt="RAG and Agentic AI" />
   <img src="https://img.shields.io/badge/QUANT-Quantitative_Systems-161B22?style=flat-square&labelColor=34D399" alt="Quantitative Systems" />
@@ -197,6 +198,22 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arshiaseyedjalili/arshiaseyedjalili/output/github-contribution-grid-snake.svg" />
   <img alt="Arshia Seyedjalili GitHub Contribution Snake" src="https://raw.githubusercontent.com/arshiaseyedjalili/arshiaseyedjalili/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arshiaseyedjalili&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arshiaseyedjalili&theme=default" />
+  <img alt="Arshia Seyedjalili GitHub Activity Chart" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arshiaseyedjalili&theme=github_dark" width="76%" />
+</picture>
+
+<br />
+
+<p>
+  <img src="https://streak-stats.demolab.com?user=arshiaseyedjalili&theme=tokyonight&hide_border=true&background=0D1117&ring=00FFCC&fire=00FFCC&currStreakLabel=00FFCC&sideLabels=94A3B8&dates=64748B" height="162" alt="Arshia Seyedjalili GitHub Streak" />
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arshiaseyedjalili&theme=github_dark" height="162" alt="Arshia Seyedjalili Repositories per Language" />
+</p>
 
 <br /><br />
 
