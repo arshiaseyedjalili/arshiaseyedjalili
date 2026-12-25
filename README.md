@@ -79,10 +79,49 @@
 <br />
 
 <p align="center">
-  <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, JsonicTrader" />
+  <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import AyandehAI, SynapseVec, JsonicTrader" />
 </p>
 
-### 01 · [SynapseVec](https://github.com/arshiaseyedjalili/SynapseVec) — Controllable 12D Mental-Space AI Recommendation Engine
+### 01 · [Ayandeh.ai](https://github.com/arshiaseyedjalili/Ayandeh.ai) — Dot-Matrix Windows AI Education OS, Live Classroom &amp; 3D Portfolio
+
+<div align="center">
+  <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai" title="Open Ayandeh.ai Official Showcase &amp; Courses Portal">
+    <img src="./assets/ayandeh-profile-laptop.webp" width="100%" alt="Ayandeh.ai — Neon Brand &amp; Interactive Laptop Showcase" />
+  </a>
+  <br /><br />
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Dot--Matrix_Windows_OS-00FFCC?style=flat-square&labelColor=161B22" alt="Dot-Matrix Windows OS" />
+    <img src="https://img.shields.io/badge/Live_Studio-WebRTC_%C2%B7_Skyroom--Grade-38BDF8?style=flat-square&labelColor=161B22" alt="Adaptive WebRTC Live Classroom" />
+    <img src="https://img.shields.io/badge/3D_World-Three.js_Obsidian_Atelier-A78BFA?style=flat-square&labelColor=161B22" alt="Three.js Obsidian Neural Atelier" />
+    <img src="https://img.shields.io/badge/Bilingual-FA_(RTL)_%C2%B7_EN_(LTR)-34D399?style=flat-square&labelColor=161B22" alt="Bilingual Persian and English" />
+    <img src="https://img.shields.io/badge/Aparat-5_Free_AI_Workshops-FFB84D?style=flat-square&labelColor=161B22" alt="5 Free Aparat AI Workshops" />
+  </p>
+  <p>
+    <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai"><strong>Explore Repository ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://ayandeh.boxd.sh"><strong>Live Platform ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai/releases/tag/v1.0.0"><strong>Watch Full HD MP4</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://www.aparat.com/ayandeh_ai"><strong>Aparat Tutorials</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
+  </p>
+</div>
+
+<p>
+  Full-featured <strong>browser-native Windows 11 Dot-Matrix AI Education OS</strong> uniting dual Dark Matte &amp; Architectural Light themes, native Persian (RTL) &amp; English (LTR) parity, <strong>Flagship Course Commerce</strong> (0–100% ticket discounts, card-to-card receipt review &amp; 5-tab instructor studios), a <strong>real-time Mail &amp; Teamwork Collaboration Hub</strong>, an adaptive <strong>Skyroom-grade WebRTC Live Classroom</strong>, a live <strong>Mentor Leaderboard</strong>, and the embedded <strong>3D Obsidian Neural Atelier</strong>.
+</p>
+
+<div dir="rtl" align="right">
+<p>
+  <strong>سامانه هوشمند و دسکتاپ تحت‌وب <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai/blob/main/README.fa.md">Ayandeh.ai</a></strong> — اکوسیستم جامع آموزش، پژوهش و کار تیمی هوش مصنوعی با طراحی اختصاصی <strong>دات‌ماتریکس ویندوز ۱۱</strong>، پشتیبانی کامل دوزبانه (فارسی/انگلیسی) و تم تاریک/روشن؛ شامل فروشگاه دوره‌ها با تیکت تخفیف و تایید فیش، پنل ۵ تب مدیریت دوره، فضای <strong>ایمیل و کار تیمی زنده</strong>، <strong>کلاس آنلاین اختصاصی WebRTC</strong>، لیدربورد منتورها، دنیای سه‌بعدی <strong>Obsidian Neural Atelier</strong> و <a href="https://www.aparat.com/ayandeh_ai">دوره‌های ویدیویی رایگان آپارات</a>.
+</p>
+</div>
+
+<br />
+
+### 02 · [SynapseVec](https://github.com/arshiaseyedjalili/SynapseVec) — Controllable 12D Mental-Space AI Recommendation Engine
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/SynapseVec" title="Open SynapseVec on GitHub">
@@ -110,7 +149,7 @@
 
 <br />
 
-### 02 · [Jsonic Trader V3.10.0](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner
+### 03 · [Jsonic Trader V3.10.0](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
