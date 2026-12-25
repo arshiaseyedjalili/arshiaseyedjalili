@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="50" viewBox="0 0 840 50" fill="none">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="840" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="bar4" x1="0" y1="0" x2="0" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB84D"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="49" rx="10" fill="url(#bg4)" stroke="#1E293B"/>
+  <rect x="1" y="8" width="3.5" height="34" rx="2" fill="url(#bar4)"/>
+  <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" letter-spacing="0.2">
+    <tspan fill="#C678DD">from</tspan>
+    <tspan fill="#38BDF8"> arshia_ai.research </tspan>
+    <tspan fill="#C678DD">import</tspan>
+    <tspan fill="#00FFCC"> CAMX</tspan><tspan fill="#94A3B8">,</tspan>
+    <tspan fill="#FFB84D"> SahifehBorhan</tspan><tspan fill="#94A3B8">,</tspan>
+    <tspan fill="#34D399"> XAI</tspan>
+  </text>
+  <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="500" fill="#475569"># 04 · RESEARCH</text>
+</svg>
