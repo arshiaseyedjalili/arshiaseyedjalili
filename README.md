@@ -141,7 +141,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, Research" />
+  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, CAMX_Intel9343" />
 </p>
 
 <table>
@@ -173,19 +173,32 @@
         <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
       </p>
     </td>
-    <!-- RIGHT SLOT: RESERVED FOR NEXT RESEARCH & WORLD-RECORD REPOSITORY -->
+    <!-- RIGHT SLOT: CAMX (Extraction-Masterpiece) — Intel Image Classification 93.43% World Record + Animated Video + Summary -->
     <td width="50%" valign="top">
-      <img src="./assets/cards/next-research-slot.svg" width="100%" alt="Reserved Slot for Next World-Record Research Repository" />
+      <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="CAMX — 93.43% Intel Image Classification World Record">
+        <img src="./assets/cards/camx_intel_gold_record_banner.svg" width="100%" alt="Intel Image Classification 93.43% World Record Banner" />
+      </a>
       <br /><br />
-      <h3>Next Research &amp; World-Record Milestone</h3>
+      <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="Open CAMX Showcase &amp; HD Walkthrough Video">
+        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/Extraction-Masterpiece/main/assets/camx-walkthrough.gif" width="100%" alt="CAMX Platform Animated Walkthrough Video Showcase" />
+      </a>
+      <br /><br />
+      <h3><a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece">CAMX (Extraction Masterpiece)</a> — Class-Attentive Mixup &amp; Dynamic Layer Freezing</h3>
       <p>
-        <img src="https://img.shields.io/badge/STATUS-RESERVED_SLOT-38BDF8?style=flat-square&labelColor=161B22" alt="Reserved Slot" />
-        <img src="https://img.shields.io/badge/TRACK-FRONTIER_AI_RESEARCH-FFB84D?style=flat-square&labelColor=161B22" alt="Frontier AI Research" />
+        <img src="https://img.shields.io/badge/INTEL_BENCHMARK-93.43%25_World_Record-F59E0B?style=flat-square&labelColor=161B22" alt="Intel Image Classification 93.43% World Record" />
+        <img src="https://img.shields.io/badge/SOTA_GAIN-+1.03%25_over_92.40%25-00FFCC?style=flat-square&labelColor=161B22" alt="+1.03% over 92.40% Prior Record" />
+        <img src="https://img.shields.io/badge/ORIGIN-Est._Dec_23%2C_2024-A78BFA?style=flat-square&labelColor=161B22" alt="Established December 23, 2024" />
       </p>
       <p>
-        Dedicated showcase slot reserved for the next upcoming benchmark-breaking AI research repository and publication.
+        Initiated <strong>December 23, 2024</strong> — eliminates decision-boundary label fluctuation by uniting online <strong>Class-Attentive Mixup</strong>, an attention-guided <strong>Dynamic Layer Freezing</strong> predictor, and the <strong>Four-Term IGCE-Loss</strong>, achieving <strong>93.43% test accuracy</strong> on Intel Image Classification (<strong>+1.03%</strong> above the prior 92.40% record).
       </p>
-      <sub><em>Coming soon — drop the next research repository here.</em></sub>
+      <p>
+        <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece"><strong>Explore Repository ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece/blob/main/assets/camx-walkthrough.mp4"><strong>Full HD MP4</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
+      </p>
     </td>
   </tr>
 </table>

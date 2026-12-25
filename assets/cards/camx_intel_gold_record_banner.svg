@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 176" width="920" height="176" fill="none">
+  <defs>
+    <linearGradient id="obsidianBg" x1="0" y1="0" x2="920" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F1A"/>
+      <stop offset="50%" stop-color="#141310"/>
+      <stop offset="100%" stop-color="#0B0F1A"/>
+    </linearGradient>
+    <linearGradient id="goldBorder" x1="0" y1="0" x2="920" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="28%" stop-color="#FDE047"/>
+      <stop offset="52%" stop-color="#F59E0B"/>
+      <stop offset="76%" stop-color="#FEF08A"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="goldText" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FEF9C3"/>
+      <stop offset="50%" stop-color="#FACC15"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx="14%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pillBg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#271F0E"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Card -->
+  <rect x="2" y="2" width="916" height="172" rx="16" fill="url(#obsidianBg)" stroke="url(#goldBorder)" stroke-width="2.6"/>
+  <rect x="8" y="8" width="904" height="160" rx="12" fill="url(#goldGlow)" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Subtle corner accents -->
+  <path d="M22 18 H48 M22 18 V44" stroke="#FDE047" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M898 18 H872 M898 18 V44" stroke="#FDE047" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M22 158 H48 M22 158 V132" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <path d="M898 158 H872 M898 158 V132" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Left Golden Crest / Trophy Emblem -->
+  <g transform="translate(46, 36)">
+    <circle cx="52" cy="52" r="46" fill="#1C1609" stroke="url(#goldBorder)" stroke-width="2.2"/>
+    <circle cx="52" cy="52" r="38" fill="none" stroke="#FACC15" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+    <path d="M36 36 H68 V49 C68 58 61 65 52 65 C43 65 36 58 36 49 Z" fill="url(#goldText)"/>
+    <path d="M36 40 H28 C28 50 32 54 37 54 M68 40 H76 C76 50 72 54 67 54" stroke="#FACC15" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <rect x="48" y="64" width="8" height="10" fill="#F59E0B"/>
+    <rect x="38" y="73" width="28" height="5" rx="2.5" fill="url(#goldText)"/>
+    <polygon points="52,41 54.4,47 60.8,47.5 55.8,51.6 57.4,57.8 52,54.4 46.6,57.8 48.2,51.6 43.2,47.5 49.6,47" fill="#141310"/>
+  </g>
+
+  <!-- Center Main Record Title -->
+  <rect x="174" y="28" width="276" height="24" rx="12" fill="#2A1F0B" stroke="#F59E0B" stroke-opacity="0.7"/>
+  <text x="190" y="44" fill="#FDE047" font-family="'JetBrains Mono','Segoe UI',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">&#9733;  WORLD RECORD BENCHMARK</text>
+
+  <text x="174" y="88" fill="url(#goldText)" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="31" font-weight="800" letter-spacing="0.3">Intel Image Classification — 93.43%</text>
+  <text x="174" y="114" fill="#E2E8F0" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="14.5" font-weight="500">Class-Attentive Mixup &amp; Dynamic Layer Freezing · Surpassing Prior 92.40% Record (+1.03%)</text>
+
+  <!-- Bottom Telemetry Pills -->
+  <g transform="translate(174, 128)">
+    <rect x="0" y="0" width="166" height="24" rx="6" fill="url(#pillBg)" stroke="#D97706" stroke-opacity="0.65"/>
+    <text x="12" y="16" fill="#FDE047" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700">GAIN: +1.03% OVER SOTA</text>
+
+    <rect x="176" y="0" width="194" height="24" rx="6" fill="url(#pillBg)" stroke="#00FFCC" stroke-opacity="0.5"/>
+    <text x="188" y="16" fill="#5EEAD4" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700">LOSS: 4-TERM IGCE-LOSS</text>
+
+    <rect x="380" y="0" width="206" height="24" rx="6" fill="url(#pillBg)" stroke="#A78BFA" stroke-opacity="0.55"/>
+    <text x="392" y="16" fill="#DDD6FE" font-family="'JetBrains Mono',Consolas,monospace" font-size="11" font-weight="700">ORIGIN: EST. DEC 23, 2024</text>
+  </g>
+
+  <!-- Right Vertical Gold Stamp -->
+  <g transform="translate(788, 34)">
+    <rect x="0" y="0" width="96" height="108" rx="12" fill="#1A150A" stroke="url(#goldBorder)" stroke-width="1.6"/>
+    <text x="48" y="34" text-anchor="middle" fill="#FDE047" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="900">93.43%</text>
+    <text x="48" y="54" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono',Consolas,monospace" font-size="10.5" font-weight="700">INTEL SOTA</text>
+    <line x1="16" y1="66" x2="80" y2="66" stroke="#F59E0B" stroke-opacity="0.45"/>
+    <text x="48" y="84" text-anchor="middle" fill="#FEF08A" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700">+1.03%</text>
+    <text x="48" y="99" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5">CAMX V2</text>
+  </g>
+</svg>
