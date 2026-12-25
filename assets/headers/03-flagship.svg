@@ -11,13 +11,12 @@
   </defs>
   <rect x="0.5" y="0.5" width="839" height="49" rx="10" fill="url(#bg3)" stroke="#1E293B"/>
   <rect x="1" y="8" width="3.5" height="34" rx="2" fill="url(#bar3)"/>
-  <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="0.2">
+  <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" letter-spacing="0.2">
     <tspan fill="#C678DD">from</tspan>
     <tspan fill="#38BDF8"> arshia_ai.flagship </tspan>
     <tspan fill="#C678DD">import</tspan>
-    <tspan fill="#00F0FF"> AyandehAI</tspan><tspan fill="#94A3B8">,</tspan>
     <tspan fill="#00FFCC"> SynapseVec</tspan><tspan fill="#94A3B8">,</tspan>
     <tspan fill="#FFB84D"> JsonicTrader</tspan>
   </text>
-  <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="500" fill="#475569"># 03 · SHOWCASE</text>
+  <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="500" fill="#475569"># 04 · SHOWCASE</text>
 </svg>
