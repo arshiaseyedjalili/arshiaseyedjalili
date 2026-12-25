@@ -146,7 +146,7 @@
 
 | Domain | Research &amp; Work | Key Impact |
 | :--- | :--- | :--- |
-| **Computer Vision** | **CAMX** · 2025–26 | Class-Attentive Mixup &amp; Dynamic Layer Freezing for decision-boundary stability — **93.43%** on Intel Image Classification. |
+| **Computer Vision** | **[CAMX · Extraction Masterpiece](https://github.com/arshiaseyedjalili/Extraction-Masterpiece)** · Est. Dec 2024 | Class-Attentive Mixup, Dynamic Layer Freezing &amp; Four-Term IGCE-Loss — **93.43%** on Intel Image Classification (`+1.03%` over `92.40%` record). |
 | **RAG &amp; Agentic AI** | **Sahifeh Borhan** | Knowledge-grounded semantic retrieval and multi-perspective structured reasoning over classical texts. |
 | **Explainable AI** | **Grad-CAM Lesion Analysis** | Visual classification paired with Grad-CAM interpretability maps for human-in-the-loop analysis. |
 | **Speech AI** | **Offline Persian ASR** | Privacy-preserving offline Persian speech-to-text pipeline with zero cloud API dependency. |
