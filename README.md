@@ -141,6 +141,58 @@
 <br />
 
 <p align="center">
+  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, Research" />
+</p>
+
+<table>
+  <tr>
+    <!-- LEFT SLOT: SkinVec — ISIC 2020 World Record + Animated Video + Summary -->
+    <td width="50%" valign="top">
+      <a href="https://github.com/arshiaseyedjalili/SkinVec" title="SkinVec — ISIC 2020 Highest ResNet World Record">
+        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SkinVec/main/assets/diagrams/isic2020_gold_record_banner.svg" width="100%" alt="ISIC 2020 Highest ResNet World Record Banner" />
+      </a>
+      <br /><br />
+      <a href="https://github.com/arshiaseyedjalili/SkinVec" title="Open SkinVec Showcase &amp; HD Video">
+        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SkinVec/main/assets/video/skinvec_preview.webp" width="100%" alt="SkinVec Platform Animated Video Showcase" />
+      </a>
+      <br /><br />
+      <h3><a href="https://github.com/arshiaseyedjalili/SkinVec">SkinVec</a> — Multi-Spectral Edge-AI Dermatology &amp; Cellular Platform</h3>
+      <p>
+        <img src="https://img.shields.io/badge/ISIC_2020-Highest_ResNet_Record-F59E0B?style=flat-square&labelColor=161B22" alt="ISIC 2020 World Record" />
+        <img src="https://img.shields.io/badge/Edge_AI-Real--Time_Local-00FFCC?style=flat-square&labelColor=161B22" alt="Real-Time Edge AI" />
+        <img src="https://img.shields.io/badge/CellGemma-E4B_Bridge-A78BFA?style=flat-square&labelColor=161B22" alt="Google CellGemma E4B" />
+      </p>
+      <p>
+        Magnetically detachable <strong>tri-modal desktop dermatoscope</strong> (Non-Polarized · Cross-Polarized · 365 nm UV-A) paired with privacy-first clinic-side Edge inference, an internally validated <strong>ResNet backbone surpassing global ISIC 2020 benchmarks</strong>, longitudinal healing-velocity vectors, and an in-silico pathway bridge to <strong>Google CellGemma</strong>.
+      </p>
+      <p>
+        <a href="https://github.com/arshiaseyedjalili/SkinVec"><strong>Explore Repository ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/assets/video/SkinVec_Overview.mp4"><strong>Full HD MP4</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
+      </p>
+    </td>
+    <!-- RIGHT SLOT: RESERVED FOR NEXT RESEARCH & WORLD-RECORD REPOSITORY -->
+    <td width="50%" valign="top">
+      <img src="./assets/cards/next-research-slot.svg" width="100%" alt="Reserved Slot for Next World-Record Research Repository" />
+      <br /><br />
+      <h3>Next Research &amp; World-Record Milestone</h3>
+      <p>
+        <img src="https://img.shields.io/badge/STATUS-RESERVED_SLOT-38BDF8?style=flat-square&labelColor=161B22" alt="Reserved Slot" />
+        <img src="https://img.shields.io/badge/TRACK-FRONTIER_AI_RESEARCH-FFB84D?style=flat-square&labelColor=161B22" alt="Frontier AI Research" />
+      </p>
+      <p>
+        Dedicated showcase slot reserved for the next upcoming benchmark-breaking AI research repository and publication.
+      </p>
+      <sub><em>Coming soon — drop the next research repository here.</em></sub>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<p align="center">
   <img src="./assets/headers/04-research.svg" width="100%" alt="from arshia_ai.research import CAMX, SahifehBorhan, XAI" />
 </p>
 

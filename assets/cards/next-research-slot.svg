@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" fill="none">
+  <defs>
+    <linearGradient id="slotBg" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="slotStroke" x1="0" y1="0" x2="640" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00FFCC" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="16" fill="url(#slotBg)" stroke="url(#slotStroke)" stroke-width="1.8" stroke-dasharray="8 6"/>
+  <!-- Subtle Grid -->
+  <g stroke="#1E293B" stroke-width="1" opacity="0.55">
+    <path d="M40 70 H600 M40 140 H600 M40 210 H600 M40 280 H600 M40 350 H600"/>
+    <path d="M120 40 V380 M240 40 V380 M360 40 V380 M480 40 V380"/>
+  </g>
+  <!-- Center Emblem -->
+  <circle cx="320" cy="148" r="44" fill="#0F172A" stroke="#00FFCC" stroke-opacity="0.65" stroke-width="1.6"/>
+  <path d="M320 128 V168 M300 148 H340" stroke="#00FFCC" stroke-width="3" stroke-linecap="round"/>
+
+  <rect x="196" y="214" width="248" height="26" rx="13" fill="#161B22" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="320" y="231" text-anchor="middle" fill="#7DD3FC" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">RESERVED · NEXT REPOSITORY</text>
+
+  <text x="320" y="278" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="23" font-weight="800">Next Research &amp; Record Slot</text>
+  <text x="320" y="306" text-anchor="middle" fill="#94A3B8" font-family="'Segoe UI',Inter,Arial,sans-serif" font-size="13.5">Upcoming flagship benchmark &amp; breakthrough publication</text>
+  <text x="320" y="328" text-anchor="middle" fill="#64748B" font-family="'JetBrains Mono',Consolas,monospace" font-size="11.5">from arshia_ai.world_records import NextMilestone</text>
+</svg>
