@@ -116,6 +116,38 @@
 <br />
 
 <p align="center">
+  <img src="./assets/headers/03b-pride-meaning.svg" width="100%" alt="from arshia_ai.heritage import SahifehBorhan as soul" />
+</p>
+
+### [Sahifeh Borhan (صحیفه برهان)](https://github.com/arshiaseyedjalili/Sahifeh-Borhan) — The Digital Living Soul of Nahj al-Balagha
+
+<div align="center">
+  <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan" title="Open Sahifeh Borhan — Digital Living Soul of Nahj al-Balagha">
+    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/Sahifeh-Borhan/main/assets/video/sahifeh-borhan-preview.webp" width="100%" alt="Sahifeh Borhan Animated Motion Showcase" />
+  </a>
+  <br /><br />
+  <p>
+    <img src="https://img.shields.io/badge/Initiative-National_Cultural_AI-EAB308?style=flat-square&labelColor=161B22" alt="National Cultural AI" />
+    <img src="https://img.shields.io/badge/Architecture-7--Agent_Cognitive_Council-14B8A6?style=flat-square&labelColor=161B22" alt="7-Agent Cognitive Council" />
+    <img src="https://img.shields.io/badge/Providers-11_Local_%26_Cloud_LLMs-00FFCC?style=flat-square&labelColor=161B22" alt="11 Local and Cloud Providers" />
+    <img src="https://img.shields.io/badge/Studio-Next.js_15_%2B_CLI-38BDF8?style=flat-square&labelColor=161B22" alt="Next.js 15 Studio and CLI" />
+  </p>
+  <p>
+    <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan"><strong>Explore Repository ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan/blob/main/assets/video/sahifeh-borhan-intro.mp4"><strong>Watch Full HD MP4</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
+  </p>
+</div>
+
+<p>
+  A national cultural &amp; spiritual AI landmark awakening the <strong>Digital Living Soul of <em>Nahj al-Balagha</em> (نفس دیجیتال نهج‌البلاغه)</strong> — orchestrating a <strong>7-Agent Hierarchical Wisdom Council</strong> (Grand Synthesizer, Spiritual Psychologist, Islamic Jurist, Child Upbringing, Marriage, Child &amp; Women's Rights) grounded in authentic Arabic sermons, letters &amp; linguistic roots, pluggable into <strong>ANY local model (Ollama, vLLM, LM Studio, Offline Graph) or cloud/custom API key</strong>.
+</p>
+
+<br />
+
+<p align="center">
   <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, JsonicTrader" />
 </p>
 
@@ -268,7 +300,7 @@
 | Domain | Research &amp; Work | Key Impact |
 | :--- | :--- | :--- |
 | **Computer Vision** | **[CAMX · Extraction Masterpiece](https://github.com/arshiaseyedjalili/Extraction-Masterpiece)** · Est. Dec 2024 | Class-Attentive Mixup, Dynamic Layer Freezing &amp; Four-Term IGCE-Loss — **93.43%** on Intel Image Classification (`+1.03%` over `92.40%` record). |
-| **RAG &amp; Agentic AI** | **Sahifeh Borhan** | Knowledge-grounded semantic retrieval and multi-perspective structured reasoning over classical texts. |
+| **RAG &amp; Agentic AI** | **[Sahifeh Borhan (صحیفه برهان)](https://github.com/arshiaseyedjalili/Sahifeh-Borhan)** | 7-agent Nahj al-Balagha cognitive council with universal local/cloud LLM engine &amp; citation-grounded reasoning. |
 | **Explainable AI** | **Grad-CAM Lesion Analysis** | Visual classification paired with Grad-CAM interpretability maps for human-in-the-loop analysis. |
 | **Speech AI** | **[Negareh · Offline Persian ASR](https://github.com/arshiaseyedjalili/Negareh)** · Est. 1399 SH | Iran's first indigenous local Persian speech-to-text model (Supreme Council of Education of Iran) with zero cloud API dependency. |
 | **Financial ML** | **Inversion Paradox** · 2026 | Theoretical &amp; experimental framework analyzing systematic prediction inversion in deep FX models. |

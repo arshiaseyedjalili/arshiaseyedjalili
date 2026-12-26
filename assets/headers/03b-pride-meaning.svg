@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="50" viewBox="0 0 840 50" fill="none">
+  <defs>
+    <linearGradient id="bgPM" x1="0" y1="0" x2="840" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#041512"/>
+      <stop offset="100%" stop-color="#121810"/>
+    </linearGradient>
+    <linearGradient id="barPM" x1="0" y1="0" x2="0" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="49" rx="10" fill="url(#bgPM)" stroke="#EAB308" stroke-opacity="0.65"/>
+  <rect x="1" y="8" width="3.5" height="34" rx="2" fill="url(#barPM)"/>
+  <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14.5" font-weight="600" letter-spacing="0.12">
+    <tspan fill="#C678DD">from</tspan>
+    <tspan fill="#5EEAD4"> arshia_ai.heritage </tspan>
+    <tspan fill="#C678DD">import</tspan>
+    <tspan fill="#FEF08A"> SahifehBorhan</tspan>
+    <tspan fill="#C678DD"> as</tspan>
+    <tspan fill="#EAB308"> soul</tspan>
+  </text>
+  <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#EAB308"># 04 · PRIDE &amp; MEANING</text>
+</svg>
