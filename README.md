@@ -25,6 +25,9 @@
   <a href="https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86">
     <img src="https://img.shields.io/badge/FARS_NEWS-IRAN'S_AI_BOY-FFB84D?style=for-the-badge&labelColor=161B22" alt="Fars News Feature — Iran's AI Boy" />
   </a>
+  <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili/discussions">
+    <img src="https://img.shields.io/badge/DISCUSSIONS-FEEDBACK_%26_IDEAS-A78BFA?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=161B22" alt="Open GitHub Discussions for Feedback and Collaboration" />
+  </a>
   <a href="mailto:seyedjalili.ai@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-CONTACT-34D399?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=161B22" alt="Email Arshia Seyedjalili" />
   </a>
@@ -405,6 +408,23 @@
       <img src="https://img.shields.io/badge/PORTFOLIO-meysamfzt.github.io-A78BFA?style=flat-square&logo=googlechrome&logoColor=A78BFA&labelColor=161B22" alt="mEYSAmFzT Portfolio" />
     </a>
     <img src="https://img.shields.io/badge/CONTRIBUTION-Profile_Visual_Design-FFB84D?style=flat-square&labelColor=161B22" alt="Profile Visual Design Contributor" />
+  </p>
+</div>
+
+<br />
+
+<div align="center">
+  <p>
+    <strong>💬 Open for Research Collaboration, Code Review &amp; Community Ideas</strong><br />
+    <sub>
+      <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili/discussions"><strong>Profile Discussions ↗</strong></a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><strong>Sahifeh Borhan Good First Issues ↗</strong></a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/arshiaseyedjalili/Negareh/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><strong>Negareh Good First Issues ↗</strong></a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/arshiaseyedjalili/ModCraft/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><strong>ModCraft Good First Issues ↗</strong></a>
+    </sub>
   </p>
 </div>
 
