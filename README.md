@@ -178,7 +178,7 @@
 <br />
 
 <p align="center">
-  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, CAMX_Intel9343" />
+  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, CAMX_Intel9343, Negareh_1399" />
 </p>
 
 <table>
@@ -240,6 +240,19 @@
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td width="76" align="center" valign="middle">
+      <a href="https://github.com/arshiaseyedjalili/Negareh" title="Negareh (نگاره) — Iran's First Indigenous Local Persian Speech-to-Text Model (1399 SH)">
+        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/Negareh/main/assets/negareh-logo-icon.png" width="58" alt="Negareh Logo" />
+      </a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/arshiaseyedjalili/Negareh">Negareh (نگاره)</a></strong> &nbsp;·&nbsp; <code>1399 SH · National First</code> &nbsp;—&nbsp; Iran's first indigenous local offline Persian Speech-to-Text model commissioned by the Supreme Council of Education of Iran (315M Wav2Vec2-XLSR-53 CTC, CLI &amp; Next.js 15 Studio). &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh/blob/main/README.fa.md"><strong>فارسی</strong></a>
+    </td>
+  </tr>
+</table>
+
 <br />
 
 <p align="center">
@@ -251,13 +264,32 @@
 | **Computer Vision** | **[CAMX · Extraction Masterpiece](https://github.com/arshiaseyedjalili/Extraction-Masterpiece)** · Est. Dec 2024 | Class-Attentive Mixup, Dynamic Layer Freezing &amp; Four-Term IGCE-Loss — **93.43%** on Intel Image Classification (`+1.03%` over `92.40%` record). |
 | **RAG &amp; Agentic AI** | **Sahifeh Borhan** | Knowledge-grounded semantic retrieval and multi-perspective structured reasoning over classical texts. |
 | **Explainable AI** | **Grad-CAM Lesion Analysis** | Visual classification paired with Grad-CAM interpretability maps for human-in-the-loop analysis. |
-| **Speech AI** | **Offline Persian ASR** | Privacy-preserving offline Persian speech-to-text pipeline with zero cloud API dependency. |
+| **Speech AI** | **[Negareh · Offline Persian ASR](https://github.com/arshiaseyedjalili/Negareh)** · Est. 1399 SH | Iran's first indigenous local Persian speech-to-text model (Supreme Council of Education of Iran) with zero cloud API dependency. |
 | **Financial ML** | **Inversion Paradox** · 2026 | Theoretical &amp; experimental framework analyzing systematic prediction inversion in deep FX models. |
 
 **Recognition & Leadership:**
 * Honored as **Best Student Leader** and featured as **«پسر هوش مصنوعی ایران»** ([Fars News](https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86)) · Former Secretary-General, National Assembly of Student Scientific Associations (UAST).
 * Co-Founder of **Ayandeh AI Academy** · AI Instructor for **Allameh Tabataba'i University** faculty, National Media Literacy Association, and UAST ([AI Showcase on Aparat](https://www.aparat.com/v/uvo8ve3)).
 * **Education:** MBA Candidate, **University of Tehran** (Faculty of Management) · B.Sc. Web Development · Associate in Computer Networks (Network Security).
+
+<br />
+
+<p align="center">
+  <img src="./assets/headers/04b-dev-fun.svg" width="100%" alt="from arshia_ai.playground import ModCraft as dev_fun" />
+</p>
+
+<table>
+  <tr>
+    <td width="76" align="center" valign="middle">
+      <a href="https://github.com/arshiaseyedjalili/ModCraft" title="ModCraft v2.0 — Universal Multi-Version Minecraft Mod Engineering Platform">
+        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/ModCraft/main/assets/modcraft-logo-icon.png" width="58" alt="ModCraft Logo" />
+      </a>
+    </td>
+    <td valign="middle">
+      <strong><a href="https://github.com/arshiaseyedjalili/ModCraft">ModCraft v2.0</a></strong> &nbsp;·&nbsp; <code>MC 1.12.2 → 1.21.5+</code> &nbsp;—&nbsp; Universal multi-version Minecraft mod engineering platform across Fabric, NeoForge, Forge &amp; Quilt with SemVer/Mixin SAT auditing, BM25 RAG, CLI &amp; Next.js 15 Forge IDE. &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft/blob/main/README.fa.md"><strong>فارسی</strong></a>
+    </td>
+  </tr>
+</table>
 
 <br />
 

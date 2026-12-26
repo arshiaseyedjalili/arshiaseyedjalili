@@ -14,10 +14,11 @@
   <rect x="1" y="8" width="3.5" height="34" rx="2" fill="url(#barWR)"/>
   <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="600" letter-spacing="0.15">
     <tspan fill="#C678DD">from</tspan>
-    <tspan fill="#38BDF8"> arshia_ai.world_records </tspan>
+    <tspan fill="#38BDF8"> arshia_ai.records </tspan>
     <tspan fill="#C678DD">import</tspan>
-    <tspan fill="#FDE047"> SkinVec_ISIC2020</tspan><tspan fill="#94A3B8">,</tspan>
-    <tspan fill="#00FFCC"> CAMX_Intel9343</tspan>
+    <tspan fill="#FDE047"> SkinVec</tspan><tspan fill="#94A3B8">,</tspan>
+    <tspan fill="#00FFCC"> CAMX</tspan><tspan fill="#94A3B8">,</tspan>
+    <tspan fill="#FFB84D"> Negareh</tspan>
   </text>
   <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#F59E0B"># 05 · WORLD RECORDS</text>
 </svg>

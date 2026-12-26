@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="50" viewBox="0 0 840 50" fill="none">
+  <defs>
+    <linearGradient id="bgFun" x1="0" y1="0" x2="840" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#0D1614"/>
+    </linearGradient>
+    <linearGradient id="barFun" x1="0" y1="0" x2="0" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#84CC16"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="49" rx="10" fill="url(#bgFun)" stroke="#10B981" stroke-opacity="0.45"/>
+  <rect x="1" y="8" width="3.5" height="34" rx="2" fill="url(#barFun)"/>
+  <text x="22" y="30.5" font-family="'JetBrains Mono','Fira Code','Cascadia Code',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" letter-spacing="0.2">
+    <tspan fill="#C678DD">from</tspan>
+    <tspan fill="#38BDF8"> arshia_ai.playground </tspan>
+    <tspan fill="#C678DD">import</tspan>
+    <tspan fill="#84CC16"> ModCraft</tspan>
+    <tspan fill="#C678DD"> as</tspan>
+    <tspan fill="#00FFCC"> dev_fun</tspan>
+  </text>
+  <text x="818" y="30" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="12" font-weight="600" fill="#10B981"># 07 · DEV FUN</text>
+</svg>
