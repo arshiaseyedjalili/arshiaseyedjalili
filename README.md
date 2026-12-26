@@ -349,7 +349,28 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arshiaseyedjalili&theme=github_dark" height="162" alt="Arshia Seyedjalili Repositories per Language" />
 </p>
 
-<br /><br />
+<br />
+
+<p align="center">
+  <img src="./assets/headers/07-contributors.svg" width="100%" alt="from arshia_ai.credits import mEYSAmFzT as design_partner" />
+</p>
+
+<div align="center">
+  <a href="https://github.com/mEYSAmFzT" title="Visit mEYSAmFzT on GitHub — Profile Visual Design Contributor">
+    <img src="./assets/cards/contributor-meysamfzt.png" width="100%" alt="mEYSAmFzT — Profile Visual Design & Showcase Contributor" />
+  </a>
+  <p>
+    <a href="https://github.com/mEYSAmFzT">
+      <img src="https://img.shields.io/badge/GITHUB-@mEYSAmFzT-00FFCC?style=flat-square&logo=github&logoColor=00FFCC&labelColor=161B22" alt="mEYSAmFzT on GitHub" />
+    </a>
+    <a href="https://meysamfzt.github.io">
+      <img src="https://img.shields.io/badge/PORTFOLIO-meysamfzt.github.io-A78BFA?style=flat-square&logo=googlechrome&logoColor=A78BFA&labelColor=161B22" alt="mEYSAmFzT Portfolio" />
+    </a>
+    <img src="https://img.shields.io/badge/CONTRIBUTION-Profile_Visual_Design-FFB84D?style=flat-square&labelColor=161B22" alt="Profile Visual Design Contributor" />
+  </p>
+</div>
+
+<br />
 
 <p>
   <em><code>From Stars to Artificial Intelligence.</code> — <strong>Arshia Seyedjalili</strong> (<code>ArshiaAi</code>)</em>
