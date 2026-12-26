@@ -182,7 +182,38 @@
 
 <br />
 
-### 02 · [Jsonic Trader V3.10.0](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner
+### 02 · [TERMINL TRADER V4.20](https://github.com/arshiaseyedjalili/TERMINL-TRADER) — Live Intraday FX Workstation &amp; 3D Optical-Glass Terminal
+
+<div align="center">
+  <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER" title="Open TERMINL TRADER V4.20 on GitHub">
+    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/TERMINL-TRADER/main/docs/media/terminl-trader-preview.gif" width="100%" alt="TERMINL TRADER V4.20 Animated Smartphone &amp; 3D Chart Showcase" />
+  </a>
+  <br /><br />
+  <p>
+    <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
+    <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass_Tunnel-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
+    <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths_%C2%B7_99.83%25%2B-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
+    <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
+    <img src="https://img.shields.io/badge/Repo-Showcase_%C2%B7_Zero_Source-64748B?style=flat-square&labelColor=161B22" alt="Showcase Zero Source" />
+  </p>
+  <p>
+    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER"><strong>Explore Repository ↗</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/media/terminl-trader-showcase.mp4"><strong>Watch Full HD MP4</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/releases/tag/v4.20"><strong>Download Signed APK</strong></a>
+    &nbsp;&nbsp;·&nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/README.fa.md"><strong>راهنمای فارسی</strong></a>
+  </p>
+</div>
+
+<p>
+  Real-time <strong>FX-10 intraday quantitative workstation</strong> engineered by <strong>Perarin Pars Co. AI Team</strong> (<em>Eng. Reza Afkari · Arshia SeyedJalili · mEYSAmFzT</em>) featuring an interactive <strong>WebGL 3D optical-glass 45-minute execution corridor</strong>, <code>±1ms</code> NTP-synced 1-second encrypted <strong>Let's Encrypt TLS 1.3</strong> telemetry, zero overnight swap (<code>$0.00</code>), compounded risk management with a persistent <code>20%</code> peak-equity circuit breaker, and a transparent <strong>60,000-path out-of-sample Monte Carlo validation archive</strong> (<code>+86.75%</code> compounded OOS on the <code>$10k</code> reference book, <code>0.00%</code> ruin, with full adverse-regime disclosure).
+</p>
+
+<br />
+
+### 03 · [Jsonic Trader V3.10.0](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
