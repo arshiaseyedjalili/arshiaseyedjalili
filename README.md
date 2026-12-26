@@ -253,6 +253,12 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/arshiaseyedjalili/Negareh" title="Negareh — Real-Time Local Persian Voice-to-Vector CTC Pipeline">
+    <img src="./assets/cards/negareh-voice-vectorize.webp" width="100%" alt="Negareh Voice-to-Vectorize Loop — 16 kHz Persian Speech to Latent Vectors and 40-Token CTC" />
+  </a>
+</p>
+
 <br />
 
 <p align="center">
