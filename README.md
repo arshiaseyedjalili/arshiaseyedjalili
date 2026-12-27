@@ -35,9 +35,9 @@
 
 <br />
 
-<!-- MODEL CARD TELEMETRY STRIP & NEURAL ECOSYSTEM TOPOLOGY (PROPOSAL 1) -->
+<!-- MODEL CARD TELEMETRY STRIP & NEURAL ECOSYSTEM TOPOLOGY (2x RETINA STUDIO PANEL) -->
 <a href="#flagship-systems" title="ArshiaAi Model Card & Neural Ecosystem Topology">
-  <img src="./assets/cards/model-card-topology.svg" width="100%" alt="ArshiaAi Model Card Telemetry Strip & Neural Ecosystem Topology — Vision & XAI, Cultural & Speech AI, Quant Finance, RecSys & Platforms" />
+  <img src="./assets/cards/model-card-topology.png" width="100%" alt="ArshiaAi Model Card Telemetry Strip & Neural Ecosystem Topology — Vision & XAI, Cultural & Speech AI, Quant Finance, RecSys & Platforms" />
 </a>
 
 </div>
@@ -64,27 +64,20 @@
   <img src="./assets/headers/02-resume-game.svg" width="100%" alt="from arshia_ai.world import interactive_3d_resume" />
 </p>
 
-<table>
-  <tr>
-    <td width="27%" align="center" valign="middle">
-      <a href="https://arshiaseyedjalili.github.io/" title="Enter Obsidian Neural Atelier — 3D Interactive Resume">
-        <img src="./assets/arshia-portrait.jpg" width="205" alt="Arshia Seyedjalili (عرشیا سیدجلیلی) — پسر هوش مصنوعی ایران" />
-      </a>
-      <br /><br />
-      <a href="https://arshiaseyedjalili.github.io/">
-        <img src="https://img.shields.io/badge/ENTER_3D_WORLD-PLAY_NOW_↗-00FFCC?style=for-the-badge&logo=three.js&logoColor=00FFCC&labelColor=161B22" alt="Enter 3D Portfolio World" />
-      </a>
-    </td>
-    <td width="73%" valign="middle">
-      <a href="https://arshiaseyedjalili.github.io/" title="Launch Obsidian Neural Atelier on Desktop WebGL">
-        <img src="./assets/devices/resume3d-desktop.png" width="100%" alt="Obsidian Neural Atelier — 3D Interactive Resume Website on Desktop Studio Monitor" />
-      </a>
-      <p>
-        <strong>Obsidian Neural Atelier</strong> — Full-code <strong>Three.js WebGL world</strong> featuring <strong>5 architectural gates</strong>, <strong>21 interactive exhibits</strong>, a holographic radar minimap, mouse/WASD &amp; mobile touch-joystick controls, and seamless English/Persian switching. &nbsp;·&nbsp; <a href="https://arshiaseyedjalili.github.io/"><strong>arshiaseyedjalili.github.io ↗</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <a href="https://arshiaseyedjalili.github.io/" title="Enter Obsidian Neural Atelier — Interactive 3D WebGL Resume">
+    <img src="./assets/devices/resume3d-desktop.png" width="100%" alt="Obsidian Neural Atelier — Live 3D WebGL Interactive Resume on Pro Display XDR" />
+  </a>
+  <br /><br />
+  <p>
+    <a href="https://arshiaseyedjalili.github.io/">
+      <img src="https://img.shields.io/badge/ENTER_3D_WORLD-PLAY_NOW_↗-00FFCC?style=for-the-badge&logo=three.js&logoColor=00FFCC&labelColor=161B22" alt="Enter 3D Portfolio World" />
+    </a>
+    <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili.github.io">
+      <img src="https://img.shields.io/badge/SOURCE-THREE.JS_WEBGL-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=161B22" alt="3D Resume Repository" />
+    </a>
+  </p>
+</div>
 
 <br />
 
@@ -133,7 +126,7 @@
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan" title="Open Sahifeh Borhan — Digital Living Soul of Nahj al-Balagha">
-    <img src="./assets/devices/sahifeh-desktop.webp" width="96%" alt="Sahifeh Borhan Animated Desktop Studio Monitor Showcase" />
+    <img src="./assets/devices/sahifeh-desktop.webp" width="100%" alt="Sahifeh Borhan — Live Studio Showcase on Pro Display XDR" />
   </a>
   <br /><br />
   <p>
@@ -175,7 +168,7 @@
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/SynapseVec" title="Open SynapseVec on GitHub">
-    <img src="./assets/devices/synapsevec-desktop.webp" width="96%" alt="SynapseVec Animated Workstation Desktop Monitor Showcase" />
+    <img src="./assets/devices/synapsevec-desktop.webp" width="100%" alt="SynapseVec — Live Workstation Showcase on Pro Display XDR" />
   </a>
   <br /><br />
   <p>
@@ -208,34 +201,29 @@
 
 <br />
 
-<!-- 2-COLUMN BENTO QUANT COCKPIT — SMARTPHONE HARDWARE FRAMES -->
+<!-- 2-COLUMN BENTO QUANT COCKPIT — BRUSHED TITANIUM FLAGSHIP SMARTPHONES -->
 <table>
   <tr>
-    <!-- LEFT PHONE: TERMINL-TRADER V4.20 -->
+    <!-- LEFT SMARTPHONE: TERMINL-TRADER V4.20 -->
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>02 · <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER">TERMINL TRADER V4.20</a></h3>
-        <sub>Live Intraday FX Workstation &amp; 3D Optical-Glass Terminal</sub>
-        <br /><br />
-        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER" title="Open TERMINL TRADER V4.20 on GitHub">
-          <img src="./assets/devices/terminl-phone.webp" width="100%" alt="TERMINL TRADER V4.20 Live Video inside Titanium Smartphone Frame" />
-        </a>
-        <br /><br />
-        <p>
-          <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
-          <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
-          <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
-          <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
-          <img src="https://img.shields.io/badge/Repo-Showcase_%C2%B7_Zero_Source-64748B?style=flat-square&labelColor=161B22" alt="Showcase Zero Source" />
-        </p>
-      </div>
+      <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER" title="Open TERMINL TRADER V4.20 on GitHub">
+        <img src="./assets/devices/terminl-phone.webp" width="100%" alt="TERMINL TRADER V4.20 Live Video inside Brushed Titanium Smartphone" />
+      </a>
+      <br /><br />
+      <h3>02 · <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER">TERMINL TRADER V4.20</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
+        <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
+        <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
+        <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
+      </p>
       <p>
         Real-time <strong>FX-10 intraday quantitative workstation</strong> engineered by <strong>Perarin Pars Co. AI Team</strong> (<em>Eng. Reza Afkari · Arshia SeyedJalili · mEYSAmFzT</em>) featuring an interactive <strong>WebGL 3D optical-glass 45-minute execution corridor</strong>, <code>±1ms</code> NTP-synced 1-second <strong>TLS 1.3</strong> telemetry, zero overnight swap (<code>$0.00</code>), persistent <code>20%</code> circuit breaker, and a transparent <strong>60,000-path OOS Monte Carlo validation archive</strong> (<code>+86.75%</code> compounded OOS on the <code>$10k</code> book, <code>0.00%</code> ruin).
       </p>
-      <p align="center">
-        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER"><strong>Repo ↗</strong></a>
+      <p>
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER"><strong>Explore Repo ↗</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/media/terminl-trader-showcase.mp4"><strong>HD MP4</strong></a>
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/media/terminl-trader-showcase.mp4"><strong>Full HD MP4</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/releases/tag/v4.20"><strong>Signed APK</strong></a>
         &nbsp;·&nbsp;
@@ -245,35 +233,31 @@
         <summary><strong>🔬 Inspect 60k Monte Carlo &amp; Execution Telemetry</strong></summary>
         <br />
         <ul>
-          <li><strong>Validation:</strong> 60,000-path out-of-sample bootstrap (`99.83%+` positive paths, `0.00%` ruin, full adverse-regime disclosure).</li>
+          <li><strong>Validation:</strong> 60,000-path out-of-sample bootstrap (<code>99.83%+</code> positive paths, <code>0.00%</code> ruin, full adverse-regime disclosure).</li>
           <li><strong>Transport:</strong> Let's Encrypt TLS 1.3 encrypted 1s feed synced within <code>±1ms</code> NTP drift.</li>
         </ul>
       </details>
     </td>
-    <!-- RIGHT PHONE: JSONIC TRADER V3.10.0 -->
+    <!-- RIGHT SMARTPHONE: JSONIC TRADER V3.10.0 -->
     <td width="50%" valign="top">
-      <div align="center">
-        <h3>03 · <a href="https://github.com/arshiaseyedjalili/JsonicTrader">Jsonic Trader V3.10.0</a></h3>
-        <sub>4H Canonical Elliott Wave &amp; Quantitative Crypto Scanner</sub>
-        <br /><br />
-        <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
-          <img src="./assets/devices/jsonic-phone.webp" width="100%" alt="Jsonic Trader V3.10.0 Live Video inside Titanium Smartphone Frame" />
-        </a>
-        <br /><br />
-        <p>
-          <img src="https://img.shields.io/badge/Release-V3.10.0-00FFCC?style=flat-square&labelColor=161B22" alt="Release V3.10.0" />
-          <img src="https://img.shields.io/badge/Stack-Kotlin_%C2%B7_C%2B%2B17_%C2%B7_Python_%C2%B7_TS-A78BFA?style=flat-square&labelColor=161B22" alt="Polyglot Stack" />
-          <img src="https://img.shields.io/badge/Android_14-Signed_APK-34D399?style=flat-square&labelColor=161B22" alt="Signed Android 14 APK" />
-          <img src="https://img.shields.io/badge/Tests-18%2F18_Passing-38BDF8?style=flat-square&labelColor=161B22" alt="18/18 Tests Passing" />
-        </p>
-      </div>
+      <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
+        <img src="./assets/devices/jsonic-phone.webp" width="100%" alt="Jsonic Trader V3.10.0 Live Video inside Brushed Titanium Smartphone" />
+      </a>
+      <br /><br />
+      <h3>03 · <a href="https://github.com/arshiaseyedjalili/JsonicTrader">Jsonic Trader V3.10.0</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Release-V3.10.0-00FFCC?style=flat-square&labelColor=161B22" alt="Release V3.10.0" />
+        <img src="https://img.shields.io/badge/Stack-Kotlin_%C2%B7_C%2B%2B17_%C2%B7_Python_%C2%B7_TS-A78BFA?style=flat-square&labelColor=161B22" alt="Polyglot Stack" />
+        <img src="https://img.shields.io/badge/Android_14-Signed_APK-34D399?style=flat-square&labelColor=161B22" alt="Signed Android 14 APK" />
+        <img src="https://img.shields.io/badge/Tests-18%2F18_Passing-38BDF8?style=flat-square&labelColor=161B22" alt="18/18 Tests Passing" />
+      </p>
       <p>
         Institutional polyglot quantitative scanner (<strong>Kotlin · C++17 · Python 3.12 · TypeScript</strong>) running a deterministic 6-stage <strong>4H Canonical Elliott Wave Engine</strong>, <strong>Dual-Scale Fibonacci PRZ</strong>, <strong>Leg Power (X = D × S)</strong>, non-repainting <strong>SignalLock</strong> Room v6 ledger, biometric local vault, and custom <strong>Nothing OS Point-and-Line Canvas UI</strong>.
       </p>
-      <p align="center">
-        <a href="https://github.com/arshiaseyedjalili/JsonicTrader"><strong>Repo ↗</strong></a>
+      <p>
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader"><strong>Explore Repo ↗</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/media/jsonic-trader-intro.mp4"><strong>HD MP4</strong></a>
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/media/jsonic-trader-intro.mp4"><strong>Full HD MP4</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/arshiaseyedjalili/JsonicTrader/releases/tag/v3.10.0"><strong>Signed APK</strong></a>
         &nbsp;·&nbsp;
@@ -299,14 +283,14 @@
 
 <table>
   <tr>
-    <!-- LEFT SLOT: SkinVec — ISIC 2020 World Record + Lab Desktop Monitor Video -->
+    <!-- LEFT SLOT: SkinVec — ISIC 2020 World Record + Studio Lab Pro Display -->
     <td width="50%" valign="top">
       <a href="https://github.com/arshiaseyedjalili/SkinVec" title="SkinVec — ISIC 2020 Highest ResNet World Record">
         <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SkinVec/main/assets/diagrams/isic2020_gold_record_banner.svg" width="100%" alt="ISIC 2020 Highest ResNet World Record Banner" />
       </a>
       <br /><br />
       <a href="https://github.com/arshiaseyedjalili/SkinVec" title="Open SkinVec Showcase &amp; HD Video">
-        <img src="./assets/devices/skinvec-desktop.webp" width="100%" alt="SkinVec Platform Animated Lab Monitor Video Showcase" />
+        <img src="./assets/devices/skinvec-desktop.webp" width="100%" alt="SkinVec Live Platform on Research Lab Pro Display XDR" />
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/SkinVec">SkinVec</a> — Multi-Spectral Edge-AI Dermatology &amp; Cellular Platform</h3>
@@ -326,14 +310,14 @@
         <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
       </p>
     </td>
-    <!-- RIGHT SLOT: CAMX (Extraction-Masterpiece) — Intel Image Classification 93.43% World Record + Lab Desktop Monitor Video -->
+    <!-- RIGHT SLOT: CAMX — 93.43% Intel Image Classification World Record + Studio Lab Pro Display -->
     <td width="50%" valign="top">
       <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="CAMX — 93.43% Intel Image Classification World Record">
         <img src="./assets/cards/camx_intel_gold_record_banner.svg" width="100%" alt="Intel Image Classification 93.43% World Record Banner" />
       </a>
       <br /><br />
       <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="Open CAMX Showcase &amp; HD Walkthrough Video">
-        <img src="./assets/devices/camx-desktop.webp" width="100%" alt="CAMX Platform Animated Lab Monitor Walkthrough Showcase" />
+        <img src="./assets/devices/camx-desktop.webp" width="100%" alt="CAMX Live Walkthrough on Research Lab Pro Display XDR" />
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece">CAMX (Extraction Masterpiece)</a> — Class-Attentive Mixup &amp; Dynamic Layer Freezing</h3>
@@ -377,15 +361,13 @@
 
 <br />
 
-<!-- EDUCATION, CAREER, HONORS & MASTER SOTA LEDGER (PROPOSAL 3 STYLE) -->
+<!-- EDUCATION, CAREER, HONORS & MASTER SOTA LEDGER (2x RETINA PROPOSAL 3 STUDIO PANEL) -->
 <p align="center">
   <img src="./assets/headers/04c-career-sota.svg" width="100%" alt="from arshia_ai.profile import Education, Career, MasterSOTALedger" />
 </p>
 
 <div align="center">
-  <img src="./assets/cards/career-education-terminal.svg" width="100%" alt="Arshia Seyedjalili Education, Experience, Teaching & National Honors Kernel Terminal" />
-  <br /><br />
-  <img src="./assets/cards/master-sota-ledger.svg" width="100%" alt="Master SOTA & Engineering Metrics Matrix — Verified Benchmarks across All Flagship Systems" />
+  <img src="./assets/cards/career-sota-studio.png" width="100%" alt="Arshia Seyedjalili Education, Experience, Honors Kernel Terminal & Master SOTA Metrics Matrix" />
 </div>
 
 <p align="center">
