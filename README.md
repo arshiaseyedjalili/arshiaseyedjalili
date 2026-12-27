@@ -33,6 +33,13 @@
   </a>
 </p>
 
+<br />
+
+<!-- MODEL CARD TELEMETRY STRIP & NEURAL ECOSYSTEM TOPOLOGY (PROPOSAL 1) -->
+<a href="#flagship-systems" title="ArshiaAi Model Card & Neural Ecosystem Topology">
+  <img src="./assets/cards/model-card-topology.svg" width="100%" alt="ArshiaAi Model Card Telemetry Strip & Neural Ecosystem Topology — Vision & XAI, Cultural & Speech AI, Quant Finance, RecSys & Platforms" />
+</a>
+
 </div>
 
 <br />
@@ -59,22 +66,22 @@
 
 <table>
   <tr>
-    <td width="30%" align="center" valign="middle">
+    <td width="27%" align="center" valign="middle">
       <a href="https://arshiaseyedjalili.github.io/" title="Enter Obsidian Neural Atelier — 3D Interactive Resume">
-        <img src="./assets/arshia-portrait.jpg" width="210" alt="Arshia Seyedjalili (عرشیا سیدجلیلی) — پسر هوش مصنوعی ایران" />
+        <img src="./assets/arshia-portrait.jpg" width="205" alt="Arshia Seyedjalili (عرشیا سیدجلیلی) — پسر هوش مصنوعی ایران" />
+      </a>
+      <br /><br />
+      <a href="https://arshiaseyedjalili.github.io/">
+        <img src="https://img.shields.io/badge/ENTER_3D_WORLD-PLAY_NOW_↗-00FFCC?style=for-the-badge&logo=three.js&logoColor=00FFCC&labelColor=161B22" alt="Enter 3D Portfolio World" />
       </a>
     </td>
-    <td width="70%" valign="middle">
-      <h3>Obsidian Neural Atelier — 3D Interactive Portfolio</h3>
+    <td width="73%" valign="middle">
+      <a href="https://arshiaseyedjalili.github.io/" title="Launch Obsidian Neural Atelier on Desktop WebGL">
+        <img src="./assets/devices/resume3d-desktop.png" width="100%" alt="Obsidian Neural Atelier — 3D Interactive Resume Website on Desktop Studio Monitor" />
+      </a>
       <p>
-        Explore my engineering journey, AI research, and flagship systems inside a custom <strong>full-code Three.js WebGL world</strong> featuring <strong>5 architectural gates</strong>, <strong>21 interactive exhibits</strong>, a holographic radar minimap, mouse/WASD &amp; mobile touch-joystick controls, and seamless English/Persian switching.
+        <strong>Obsidian Neural Atelier</strong> — Full-code <strong>Three.js WebGL world</strong> featuring <strong>5 architectural gates</strong>, <strong>21 interactive exhibits</strong>, a holographic radar minimap, mouse/WASD &amp; mobile touch-joystick controls, and seamless English/Persian switching. &nbsp;·&nbsp; <a href="https://arshiaseyedjalili.github.io/"><strong>arshiaseyedjalili.github.io ↗</strong></a>
       </p>
-      <p>
-        <a href="https://arshiaseyedjalili.github.io/">
-          <img src="https://img.shields.io/badge/ENTER_3D_WORLD-PLAY_NOW_↗-00FFCC?style=for-the-badge&logo=three.js&logoColor=00FFCC&labelColor=161B22" alt="Enter 3D Portfolio World" />
-        </a>
-      </p>
-      <sub>Live at <a href="https://arshiaseyedjalili.github.io/"><strong>arshiaseyedjalili.github.io</strong></a> &nbsp;·&nbsp; Zero-dependency static WebGL experience</sub>
     </td>
   </tr>
 </table>
@@ -126,7 +133,7 @@
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan" title="Open Sahifeh Borhan — Digital Living Soul of Nahj al-Balagha">
-    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/Sahifeh-Borhan/main/assets/video/sahifeh-borhan-preview.webp" width="100%" alt="Sahifeh Borhan Animated Motion Showcase" />
+    <img src="./assets/devices/sahifeh-desktop.webp" width="96%" alt="Sahifeh Borhan Animated Desktop Studio Monitor Showcase" />
   </a>
   <br /><br />
   <p>
@@ -148,17 +155,27 @@
   A national cultural &amp; spiritual AI landmark awakening the <strong>Digital Living Soul of <em>Nahj al-Balagha</em> (نفس دیجیتال نهج‌البلاغه)</strong> — orchestrating a <strong>7-Agent Hierarchical Wisdom Council</strong> (Grand Synthesizer, Spiritual Psychologist, Islamic Jurist, Child Upbringing, Marriage, Child &amp; Women's Rights) grounded in authentic Arabic sermons, letters &amp; linguistic roots, pluggable into <strong>ANY local model (Ollama, vLLM, LM Studio, Offline Graph) or cloud/custom API key</strong>.
 </p>
 
+<details>
+  <summary><strong>🔬 Inspect 7-Agent Wisdom Council &amp; Universal Provider Architecture</strong></summary>
+  <br />
+  <ul>
+    <li><strong>7 Specialist Nodes:</strong> Grand Synthesizer (Coordinator), Spiritual Psychology, Islamic Jurisprudence, Child Upbringing, Marriage &amp; Family, Child Rights, and Women's Rights — retrieving verified Subhi Salih Arabic passages, Persian translations &amp; linguistic roots.</li>
+    <li><strong>11 Zero-Lock-In Backends:</strong> Local offline execution (<code>Ollama</code>, <code>vLLM</code>, <code>LM Studio</code>, <code>llama.cpp</code>, deterministic <code>offline</code> knowledge graph) plus cloud &amp; custom OpenAI-compatible gateways (Gemini, OpenAI, Claude, OpenRouter, AvalAI) with zero hardcoded API keys.</li>
+  </ul>
+</details>
+
 <br />
 
+<a id="flagship-systems"></a>
 <p align="center">
-  <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, JsonicTrader" />
+  <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, TerminlTrader, JsonicTrader" />
 </p>
 
 ### 01 · [SynapseVec](https://github.com/arshiaseyedjalili/SynapseVec) — Controllable 12D Mental-Space AI Recommendation Engine
 
 <div align="center">
   <a href="https://github.com/arshiaseyedjalili/SynapseVec" title="Open SynapseVec on GitHub">
-    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SynapseVec/main/assets/synapsevec-intro.gif" width="100%" alt="SynapseVec Animated Video Showcase" />
+    <img src="./assets/devices/synapsevec-desktop.webp" width="96%" alt="SynapseVec Animated Workstation Desktop Monitor Showcase" />
   </a>
   <br /><br />
   <p>
@@ -180,66 +197,99 @@
   Sub-millisecond, inference-time steerable AI recommendation engine grounded in a unified <strong>12-Dimensional Latent Mental Space</strong> [0, 1]<sup>12</sup> — unifying <strong>Fast Greedy MAP DPP</strong> (<em>NeurIPS 2018</em>), <strong>Steck KL Calibration</strong> (<em>RecSys 2018</em>), <strong>Counterfactual IPS/SNIPS Debiasing</strong> (<em>ICML 2016</em>), <strong>12D LinUCB Contextual Bandits</strong>, Exposure Gini fairness caps, and a Zero-PII Privacy Firewall.
 </p>
 
-<br />
-
-### 02 · [TERMINL TRADER V4.20](https://github.com/arshiaseyedjalili/TERMINL-TRADER) — Live Intraday FX Workstation &amp; 3D Optical-Glass Terminal
-
-<div align="center">
-  <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER" title="Open TERMINL TRADER V4.20 on GitHub">
-    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/TERMINL-TRADER/main/docs/media/terminl-trader-preview.gif" width="100%" alt="TERMINL TRADER V4.20 Animated Smartphone &amp; 3D Chart Showcase" />
-  </a>
-  <br /><br />
-  <p>
-    <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
-    <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass_Tunnel-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
-    <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths_%C2%B7_99.83%25%2B-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
-    <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
-    <img src="https://img.shields.io/badge/Repo-Showcase_%C2%B7_Zero_Source-64748B?style=flat-square&labelColor=161B22" alt="Showcase Zero Source" />
-  </p>
-  <p>
-    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER"><strong>Explore Repository ↗</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/media/terminl-trader-showcase.mp4"><strong>Watch Full HD MP4</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/releases/tag/v4.20"><strong>Download Signed APK</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/README.fa.md"><strong>راهنمای فارسی</strong></a>
-  </p>
-</div>
-
-<p>
-  Real-time <strong>FX-10 intraday quantitative workstation</strong> engineered by <strong>Perarin Pars Co. AI Team</strong> (<em>Eng. Reza Afkari · Arshia SeyedJalili · mEYSAmFzT</em>) featuring an interactive <strong>WebGL 3D optical-glass 45-minute execution corridor</strong>, <code>±1ms</code> NTP-synced 1-second encrypted <strong>Let's Encrypt TLS 1.3</strong> telemetry, zero overnight swap (<code>$0.00</code>), compounded risk management with a persistent <code>20%</code> peak-equity circuit breaker, and a transparent <strong>60,000-path out-of-sample Monte Carlo validation archive</strong> (<code>+86.75%</code> compounded OOS on the <code>$10k</code> reference book, <code>0.00%</code> ruin, with full adverse-regime disclosure).
-</p>
+<details>
+  <summary><strong>🔬 Inspect 12D Latent Space Math &amp; Empirical Benchmarks</strong></summary>
+  <br />
+  <ul>
+    <li><strong>Inference Speed &amp; Accuracy:</strong> <code>0.72ms P95</code> latency, <code>0.9889 NDCG@5</code>, <code>0.9112</code> SNIPS counterfactual utility, <code>99.0%</code> L1 vector cache hit rate, <code>0</code> PII leaks.</li>
+    <li><strong>Dual Input/Output Control Plane:</strong> Real-time axis steering across all 12 cognitive dimensions with Cholesky MAP DPP diversity and Steck KL category calibration.</li>
+  </ul>
+</details>
 
 <br />
 
-### 03 · [Jsonic Trader V3.10.0](https://github.com/arshiaseyedjalili/JsonicTrader) — 4H Canonical Elliott Wave & Quantitative Crypto Scanner
-
-<div align="center">
-  <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
-    <img src="https://raw.githubusercontent.com/arshiaseyedjalili/JsonicTrader/main/docs/media/jsonic-trader-demo.gif" width="100%" alt="Jsonic Trader V3.10 Animated Video Showcase" />
-  </a>
-  <br /><br />
-  <p>
-    <img src="https://img.shields.io/badge/Release-V3.10.0-00FFCC?style=flat-square&labelColor=161B22" alt="Release V3.10.0" />
-    <img src="https://img.shields.io/badge/Stack-Kotlin_%C2%B7_C%2B%2B17_%C2%B7_Python_%C2%B7_TS-A78BFA?style=flat-square&labelColor=161B22" alt="Polyglot Stack" />
-    <img src="https://img.shields.io/badge/Android_14-Signed_APK-34D399?style=flat-square&labelColor=161B22" alt="Signed Android 14 APK" />
-    <img src="https://img.shields.io/badge/Tests-18%2F18_Passing-38BDF8?style=flat-square&labelColor=161B22" alt="18/18 Tests Passing" />
-  </p>
-  <p>
-    <a href="https://github.com/arshiaseyedjalili/JsonicTrader"><strong>Explore Repository ↗</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/media/jsonic-trader-intro.mp4"><strong>Watch Full HD MP4</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/JsonicTrader/releases/tag/v3.10.0"><strong>Download Signed APK</strong></a>
-    &nbsp;&nbsp;·&nbsp;&nbsp;
-    <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/README.fa.md"><strong>راهنمای فارسی</strong></a>
-  </p>
-</div>
-
-<p>
-  Institutional polyglot quantitative scanner (<strong>Kotlin · C++17 · Python 3.12 · TypeScript</strong>) running a deterministic 6-stage <strong>4H Canonical Elliott Wave Engine</strong>, <strong>Dual-Scale Fibonacci PRZ</strong>, <strong>Leg Power (X = D × S)</strong>, non-repainting <strong>SignalLock</strong> Room v6 ledger, biometric local vault, and custom Nothing OS Point-and-Line Canvas UI.
-</p>
+<!-- 2-COLUMN BENTO QUANT COCKPIT — SMARTPHONE HARDWARE FRAMES -->
+<table>
+  <tr>
+    <!-- LEFT PHONE: TERMINL-TRADER V4.20 -->
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>02 · <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER">TERMINL TRADER V4.20</a></h3>
+        <sub>Live Intraday FX Workstation &amp; 3D Optical-Glass Terminal</sub>
+        <br /><br />
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER" title="Open TERMINL TRADER V4.20 on GitHub">
+          <img src="./assets/devices/terminl-phone.webp" width="100%" alt="TERMINL TRADER V4.20 Live Video inside Titanium Smartphone Frame" />
+        </a>
+        <br /><br />
+        <p>
+          <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
+          <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
+          <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
+          <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
+          <img src="https://img.shields.io/badge/Repo-Showcase_%C2%B7_Zero_Source-64748B?style=flat-square&labelColor=161B22" alt="Showcase Zero Source" />
+        </p>
+      </div>
+      <p>
+        Real-time <strong>FX-10 intraday quantitative workstation</strong> engineered by <strong>Perarin Pars Co. AI Team</strong> (<em>Eng. Reza Afkari · Arshia SeyedJalili · mEYSAmFzT</em>) featuring an interactive <strong>WebGL 3D optical-glass 45-minute execution corridor</strong>, <code>±1ms</code> NTP-synced 1-second <strong>TLS 1.3</strong> telemetry, zero overnight swap (<code>$0.00</code>), persistent <code>20%</code> circuit breaker, and a transparent <strong>60,000-path OOS Monte Carlo validation archive</strong> (<code>+86.75%</code> compounded OOS on the <code>$10k</code> book, <code>0.00%</code> ruin).
+      </p>
+      <p align="center">
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER"><strong>Repo ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/media/terminl-trader-showcase.mp4"><strong>HD MP4</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/releases/tag/v4.20"><strong>Signed APK</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER/blob/main/docs/README.fa.md"><strong>فارسی</strong></a>
+      </p>
+      <details>
+        <summary><strong>🔬 Inspect 60k Monte Carlo &amp; Execution Telemetry</strong></summary>
+        <br />
+        <ul>
+          <li><strong>Validation:</strong> 60,000-path out-of-sample bootstrap (`99.83%+` positive paths, `0.00%` ruin, full adverse-regime disclosure).</li>
+          <li><strong>Transport:</strong> Let's Encrypt TLS 1.3 encrypted 1s feed synced within <code>±1ms</code> NTP drift.</li>
+        </ul>
+      </details>
+    </td>
+    <!-- RIGHT PHONE: JSONIC TRADER V3.10.0 -->
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>03 · <a href="https://github.com/arshiaseyedjalili/JsonicTrader">Jsonic Trader V3.10.0</a></h3>
+        <sub>4H Canonical Elliott Wave &amp; Quantitative Crypto Scanner</sub>
+        <br /><br />
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader" title="Open Jsonic Trader on GitHub">
+          <img src="./assets/devices/jsonic-phone.webp" width="100%" alt="Jsonic Trader V3.10.0 Live Video inside Titanium Smartphone Frame" />
+        </a>
+        <br /><br />
+        <p>
+          <img src="https://img.shields.io/badge/Release-V3.10.0-00FFCC?style=flat-square&labelColor=161B22" alt="Release V3.10.0" />
+          <img src="https://img.shields.io/badge/Stack-Kotlin_%C2%B7_C%2B%2B17_%C2%B7_Python_%C2%B7_TS-A78BFA?style=flat-square&labelColor=161B22" alt="Polyglot Stack" />
+          <img src="https://img.shields.io/badge/Android_14-Signed_APK-34D399?style=flat-square&labelColor=161B22" alt="Signed Android 14 APK" />
+          <img src="https://img.shields.io/badge/Tests-18%2F18_Passing-38BDF8?style=flat-square&labelColor=161B22" alt="18/18 Tests Passing" />
+        </p>
+      </div>
+      <p>
+        Institutional polyglot quantitative scanner (<strong>Kotlin · C++17 · Python 3.12 · TypeScript</strong>) running a deterministic 6-stage <strong>4H Canonical Elliott Wave Engine</strong>, <strong>Dual-Scale Fibonacci PRZ</strong>, <strong>Leg Power (X = D × S)</strong>, non-repainting <strong>SignalLock</strong> Room v6 ledger, biometric local vault, and custom <strong>Nothing OS Point-and-Line Canvas UI</strong>.
+      </p>
+      <p align="center">
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader"><strong>Repo ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/media/jsonic-trader-intro.mp4"><strong>HD MP4</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader/releases/tag/v3.10.0"><strong>Signed APK</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/arshiaseyedjalili/JsonicTrader/blob/main/docs/README.fa.md"><strong>فارسی</strong></a>
+      </p>
+      <details>
+        <summary><strong>🔬 Inspect 6-Stage Wave Engine &amp; SignalLock</strong></summary>
+        <br />
+        <ul>
+          <li><strong>Deterministic Scanner:</strong> Multi-exchange failover (Binance → OKX → Bybit), 4H + 1D macro alignment &amp; Leg Power scoring.</li>
+          <li><strong>Integrity:</strong> Non-repainting Room v6 <code>SignalLock</code> audit trail + Android 14 Biometric Vault (18/18 tests passing).</li>
+        </ul>
+      </details>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -249,14 +299,14 @@
 
 <table>
   <tr>
-    <!-- LEFT SLOT: SkinVec — ISIC 2020 World Record + Animated Video + Summary -->
+    <!-- LEFT SLOT: SkinVec — ISIC 2020 World Record + Lab Desktop Monitor Video -->
     <td width="50%" valign="top">
       <a href="https://github.com/arshiaseyedjalili/SkinVec" title="SkinVec — ISIC 2020 Highest ResNet World Record">
         <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SkinVec/main/assets/diagrams/isic2020_gold_record_banner.svg" width="100%" alt="ISIC 2020 Highest ResNet World Record Banner" />
       </a>
       <br /><br />
       <a href="https://github.com/arshiaseyedjalili/SkinVec" title="Open SkinVec Showcase &amp; HD Video">
-        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/SkinVec/main/assets/video/skinvec_preview.webp" width="100%" alt="SkinVec Platform Animated Video Showcase" />
+        <img src="./assets/devices/skinvec-desktop.webp" width="100%" alt="SkinVec Platform Animated Lab Monitor Video Showcase" />
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/SkinVec">SkinVec</a> — Multi-Spectral Edge-AI Dermatology &amp; Cellular Platform</h3>
@@ -276,14 +326,14 @@
         <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
       </p>
     </td>
-    <!-- RIGHT SLOT: CAMX (Extraction-Masterpiece) — Intel Image Classification 93.43% World Record + Animated Video + Summary -->
+    <!-- RIGHT SLOT: CAMX (Extraction-Masterpiece) — Intel Image Classification 93.43% World Record + Lab Desktop Monitor Video -->
     <td width="50%" valign="top">
       <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="CAMX — 93.43% Intel Image Classification World Record">
         <img src="./assets/cards/camx_intel_gold_record_banner.svg" width="100%" alt="Intel Image Classification 93.43% World Record Banner" />
       </a>
       <br /><br />
       <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="Open CAMX Showcase &amp; HD Walkthrough Video">
-        <img src="https://raw.githubusercontent.com/arshiaseyedjalili/Extraction-Masterpiece/main/assets/camx-walkthrough.gif" width="100%" alt="CAMX Platform Animated Walkthrough Video Showcase" />
+        <img src="./assets/devices/camx-desktop.webp" width="100%" alt="CAMX Platform Animated Lab Monitor Walkthrough Showcase" />
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece">CAMX (Extraction Masterpiece)</a> — Class-Attentive Mixup &amp; Dynamic Layer Freezing</h3>
@@ -327,6 +377,28 @@
 
 <br />
 
+<!-- EDUCATION, CAREER, HONORS & MASTER SOTA LEDGER (PROPOSAL 3 STYLE) -->
+<p align="center">
+  <img src="./assets/headers/04c-career-sota.svg" width="100%" alt="from arshia_ai.profile import Education, Career, MasterSOTALedger" />
+</p>
+
+<div align="center">
+  <img src="./assets/cards/career-education-terminal.svg" width="100%" alt="Arshia Seyedjalili Education, Experience, Teaching & National Honors Kernel Terminal" />
+  <br /><br />
+  <img src="./assets/cards/master-sota-ledger.svg" width="100%" alt="Master SOTA & Engineering Metrics Matrix — Verified Benchmarks across All Flagship Systems" />
+</div>
+
+<p align="center">
+  <sub>
+    Verified Press &amp; Media:
+    <a href="https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86"><strong>Fars News — «پسر هوش مصنوعی ایران» ↗</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://www.aparat.com/v/uvo8ve3"><strong>AI Teaching Showcase on Aparat ↗</strong></a>
+  </sub>
+</p>
+
+<br />
+
 <p align="center">
   <img src="./assets/headers/04-research.svg" width="100%" alt="from arshia_ai.research import CAMX, SahifehBorhan, XAI" />
 </p>
@@ -338,11 +410,6 @@
 | **Explainable AI** | **Grad-CAM Lesion Analysis** | Visual classification paired with Grad-CAM interpretability maps for human-in-the-loop analysis. |
 | **Speech AI** | **[Negareh · Offline Persian ASR](https://github.com/arshiaseyedjalili/Negareh)** · Est. 1399 SH | Iran's first indigenous local Persian speech-to-text model (Supreme Council of Education of Iran) with zero cloud API dependency. |
 | **Financial ML** | **Inversion Paradox** · 2026 | Theoretical &amp; experimental framework analyzing systematic prediction inversion in deep FX models. |
-
-**Recognition & Leadership:**
-* Honored as **Best Student Leader** and featured as **«پسر هوش مصنوعی ایران»** ([Fars News](https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86)) · Former Secretary-General, National Assembly of Student Scientific Associations (UAST).
-* Co-Founder of **Ayandeh AI Academy** · AI Instructor for **Allameh Tabataba'i University** faculty, National Media Literacy Association, and UAST ([AI Showcase on Aparat](https://www.aparat.com/v/uvo8ve3)).
-* **Education:** MBA Candidate, **University of Tehran** (Faculty of Management) · B.Sc. Web Development · Associate in Computer Networks (Network Security).
 
 <br />
 

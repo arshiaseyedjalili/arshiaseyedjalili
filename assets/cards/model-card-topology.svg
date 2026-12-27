@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" fill="none">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="920" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0F17"/>
+      <stop offset="50%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B111E"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FFCC" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00FFCC" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00FFCC"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFB84D"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.9" fill="#1E293B" opacity="0.75"/>
+    </pattern>
+    <style>
+      .flow-l { stroke-dasharray: 6 6; animation: dashRev 2.6s linear infinite; }
+      .flow-r { stroke-dasharray: 6 6; animation: dashFwd 2.6s linear infinite; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; transform-origin: 460px 238px; }
+      .orbit { animation: spinSlow 24s linear infinite; transform-origin: 460px 238px; }
+      @keyframes dashFwd { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes dashRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 24; } }
+      @keyframes pulseGlow { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="919" height="389" rx="14" fill="url(#canvasBg)" stroke="#21262D"/>
+
+  <!-- Model Card Telemetry Strip -->
+  <rect x="16" y="16" width="888" height="72" rx="10" fill="#131922" stroke="#263041"/>
+  <circle cx="34" cy="34" r="4" fill="#00FFCC"/>
+  <text x="46" y="38" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600" fill="#94A3B8" letter-spacing="0.8">MODEL CARD TELEMETRY STRIP</text>
+  <text x="888" y="38" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#34D399">● ACTIVE // DETERMINISTIC AI</text>
+
+  <!-- 6 Telemetry Pills -->
+  <g font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" font-weight="600">
+    <!-- Pill 1 -->
+    <rect x="28" y="49" width="218" height="26" rx="6" fill="#0D2626" stroke="#00FFCC" stroke-opacity="0.55"/>
+    <text x="137" y="66" text-anchor="middle" fill="#00FFCC">MODEL: arshia_ai/v2026-flagship</text>
+    <!-- Pill 2 -->
+    <rect x="255" y="49" width="136" height="26" rx="6" fill="#231D11" stroke="#FFB84D" stroke-opacity="0.55"/>
+    <text x="323" y="66" text-anchor="middle" fill="#FFB84D">10 FLAGSHIP SYSTEMS</text>
+    <!-- Pill 3 -->
+    <rect x="400" y="49" width="122" height="26" rx="6" fill="#1D1630" stroke="#A78BFA" stroke-opacity="0.55"/>
+    <text x="461" y="66" text-anchor="middle" fill="#C4B5FD">3 WORLD RECORDS</text>
+    <!-- Pill 4 -->
+    <rect x="531" y="49" width="88" height="26" rx="6" fill="#0D202E" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="575" y="66" text-anchor="middle" fill="#38BDF8">0.72ms P95</text>
+    <!-- Pill 5 -->
+    <rect x="628" y="49" width="124" height="26" rx="6" fill="#0D261D" stroke="#34D399" stroke-opacity="0.55"/>
+    <text x="690" y="66" text-anchor="middle" fill="#34D399">60,000-PATH MC</text>
+    <!-- Pill 6 -->
+    <rect x="761" y="49" width="130" height="26" rx="6" fill="#201829" stroke="#F59E0B" stroke-opacity="0.55"/>
+    <text x="826" y="66" text-anchor="middle" fill="#FBBF24">7-AGENT COUNCIL</text>
+  </g>
+
+  <!-- Neural Ecosystem Topology Container -->
+  <rect x="16" y="100" width="888" height="274" rx="12" fill="#0C1119" stroke="#263041"/>
+  <rect x="17" y="101" width="886" height="272" rx="11" fill="url(#dotGrid)"/>
+  <text x="34" y="124" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11.5" font-weight="600" fill="#64748B" letter-spacing="1.2">NEURAL ECOSYSTEM TOPOLOGY</text>
+  <text x="886" y="124" text-anchor="end" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="10.5" fill="#475569">4 DOMAINS · 10 PRODUCTION SYSTEMS</text>
+
+  <!-- Connecting Pathways -->
+  <!-- Top-Left (Vision & XAI) -->
+  <path d="M 304 186 C 350 186, 365 218, 396 226" stroke="#38BDF8" stroke-width="1.8" stroke-opacity="0.35"/>
+  <path d="M 304 186 C 350 186, 365 218, 396 226" stroke="#00FFCC" stroke-width="1.8" class="flow-r"/>
+  <!-- Bottom-Left (Cultural & Speech AI) -->
+  <path d="M 304 300 C 350 300, 365 260, 396 250" stroke="#EAB308" stroke-width="1.8" stroke-opacity="0.35"/>
+  <path d="M 304 300 C 350 300, 365 260, 396 250" stroke="#FFB84D" stroke-width="1.8" class="flow-r"/>
+  <!-- Top-Right (Quant Finance) -->
+  <path d="M 616 186 C 570 186, 555 218, 524 226" stroke="#34D399" stroke-width="1.8" stroke-opacity="0.35"/>
+  <path d="M 616 186 C 570 186, 555 218, 524 226" stroke="#34D399" stroke-width="1.8" class="flow-l"/>
+  <!-- Bottom-Right (RecSys & Platforms) -->
+  <path d="M 616 300 C 570 300, 555 260, 524 250" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.35"/>
+  <path d="M 616 300 C 570 300, 555 260, 524 250" stroke="#A78BFA" stroke-width="1.8" class="flow-l"/>
+
+  <!-- Central Glowing Core -->
+  <circle cx="460" cy="238" r="96" fill="url(#coreGlow)" class="pulse"/>
+  <circle cx="460" cy="238" r="76" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="4 4" class="orbit"/>
+  <circle cx="460" cy="238" r="62" fill="#0F172A" stroke="url(#coreRing)" stroke-width="2.2"/>
+  <circle cx="460" cy="238" r="54" fill="none" stroke="#00FFCC" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Orbital Accent Nodes -->
+  <circle cx="460" cy="162" r="3.5" fill="#00FFCC"/>
+  <circle cx="536" cy="238" r="3.5" fill="#34D399"/>
+  <circle cx="460" cy="314" r="3.5" fill="#FFB84D"/>
+  <circle cx="384" cy="238" r="3.5" fill="#38BDF8"/>
+
+  <text x="460" y="232" text-anchor="middle" font-family="'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">ArshiaAi</text>
+  <text x="460" y="250" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="10.2" font-weight="600" fill="#00FFCC">Deterministic</text>
+  <text x="460" y="264" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="10.2" font-weight="600" fill="#94A3B8">AI Core</text>
+
+  <!-- Cluster 1: Top-Left · Vision & XAI -->
+  <g>
+    <rect x="34" y="144" width="270" height="84" rx="10" fill="#131B26" stroke="#263448"/>
+    <rect x="34" y="156" width="3" height="60" rx="1.5" fill="#00FFCC"/>
+    <!-- Mini Neural Icon -->
+    <g stroke="#38BDF8" stroke-width="1.1" opacity="0.85">
+      <line x1="252" y1="170" x2="270" y2="176"/><line x1="252" y1="170" x2="270" y2="194"/>
+      <line x1="252" y1="186" x2="270" y2="176"/><line x1="252" y1="186" x2="270" y2="194"/>
+      <line x1="252" y1="202" x2="270" y2="194"/><line x1="270" y1="176" x2="288" y2="186"/>
+      <line x1="270" y1="194" x2="288" y2="186"/>
+    </g>
+    <circle cx="252" cy="170" r="3" fill="#00FFCC"/><circle cx="252" cy="186" r="3" fill="#38BDF8"/><circle cx="252" cy="202" r="3" fill="#A78BFA"/>
+    <circle cx="270" cy="176" r="3" fill="#34D399"/><circle cx="270" cy="194" r="3" fill="#FFB84D"/>
+    <circle cx="288" cy="186" r="3.5" fill="#00FFCC"/>
+    <text x="50" y="170" font-family="'Inter',-apple-system,'Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Vision &amp; XAI</text>
+    <text x="50" y="191" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#00FFCC">SkinVec · ISIC 2020 Record</text>
+    <text x="50" y="210" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#94A3B8">CAMX · 93.43% Intel SOTA</text>
+  </g>
+
+  <!-- Cluster 2: Bottom-Left · Cultural & Speech AI -->
+  <g>
+    <rect x="34" y="256" width="270" height="84" rx="10" fill="#131B26" stroke="#263448"/>
+    <rect x="34" y="268" width="3" height="60" rx="1.5" fill="#FFB84D"/>
+    <!-- Mini Waveform Icon -->
+    <g fill="#FFB84D">
+      <rect x="248" y="294" width="3" height="10" rx="1.5" opacity="0.6"/>
+      <rect x="254" y="286" width="3" height="26" rx="1.5" opacity="0.85"/>
+      <rect x="260" y="278" width="3" height="42" rx="1.5"/>
+      <rect x="266" y="284" width="3" height="30" rx="1.5" fill="#14B8A6"/>
+      <rect x="272" y="290" width="3" height="18" rx="1.5" fill="#14B8A6" opacity="0.85"/>
+      <rect x="278" y="282" width="3" height="34" rx="1.5" fill="#38BDF8"/>
+      <rect x="284" y="292" width="3" height="14" rx="1.5" fill="#38BDF8" opacity="0.7"/>
+    </g>
+    <text x="50" y="282" font-family="'Inter',-apple-system,'Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Cultural &amp; Speech AI</text>
+    <text x="50" y="303" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#FFB84D">Sahifeh Borhan · 7 Agents</text>
+    <text x="50" y="322" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#94A3B8">Negareh · 1399 Persian ASR</text>
+  </g>
+
+  <!-- Cluster 3: Top-Right · Quant Finance -->
+  <g>
+    <rect x="616" y="144" width="270" height="84" rx="10" fill="#131B26" stroke="#263448"/>
+    <rect x="883" y="156" width="3" height="60" rx="1.5" fill="#34D399"/>
+    <!-- Mini Candlestick Icon -->
+    <g>
+      <line x1="636" y1="168" x2="636" y2="206" stroke="#34D399" stroke-width="1.3"/>
+      <rect x="633" y="177" width="6" height="18" rx="1" fill="#34D399"/>
+      <line x1="647" y1="176" x2="647" y2="208" stroke="#F87171" stroke-width="1.3"/>
+      <rect x="644" y="185" width="6" height="13" rx="1" fill="#F87171"/>
+      <line x1="658" y1="164" x2="658" y2="200" stroke="#00FFCC" stroke-width="1.3"/>
+      <rect x="655" y="170" width="6" height="20" rx="1" fill="#00FFCC"/>
+    </g>
+    <text x="676" y="170" font-family="'Inter',-apple-system,'Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">Quant Finance</text>
+    <text x="676" y="191" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#34D399">TERMINL-TRADER · 60k MC</text>
+    <text x="676" y="210" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#94A3B8">JsonicTrader · 4H Elliott</text>
+  </g>
+
+  <!-- Cluster 4: Bottom-Right · RecSys & Platforms -->
+  <g>
+    <rect x="616" y="256" width="270" height="84" rx="10" fill="#131B26" stroke="#263448"/>
+    <rect x="883" y="268" width="3" height="60" rx="1.5" fill="#A78BFA"/>
+    <!-- Mini 12D Radar Icon -->
+    <g transform="translate(648, 298)">
+      <polygon points="0,-16 14,-8 14,8 0,16 -14,8 -14,-8" fill="none" stroke="#A78BFA" stroke-width="1.2" opacity="0.6"/>
+      <polygon points="0,-11 9,-4 11,6 0,9 -8,5 -10,-6" fill="#00FFCC" fill-opacity="0.22" stroke="#00FFCC" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="2.2" fill="#00FFCC"/>
+    </g>
+    <text x="676" y="282" font-family="'Inter',-apple-system,'Segoe UI',sans-serif" font-size="14" font-weight="700" fill="#F1F5F9">RecSys &amp; Platforms</text>
+    <text x="676" y="303" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#C4B5FD">SynapseVec · 12D Latent</text>
+    <text x="676" y="322" font-family="'JetBrains Mono',ui-monospace,Consolas,monospace" font-size="11" fill="#94A3B8">Ayandeh.ai OS · ModCraft</text>
+  </g>
+</svg>
