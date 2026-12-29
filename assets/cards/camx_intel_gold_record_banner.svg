@@ -25,6 +25,23 @@
       <stop offset="0%" stop-color="#271F0E"/>
       <stop offset="100%" stop-color="#1C1917"/>
     </linearGradient>
+  
+    <linearGradient id="goldFoilSweep" x1="0" y1="0" x2="220" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF9C3" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FEF9C3" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FEF9C3" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-320 0" to="1180 0" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="goldCardClip"><rect x="2" y="2" width="916" height="172" rx="16"/></clipPath>
+    <style>
+      .gold-spin { animation: gspin 22s linear infinite; transform-origin: 52px 52px; }
+      @keyframes gspin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+      
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+    </style>
   </defs>
 
   <!-- Main Card -->
@@ -40,7 +57,7 @@
   <!-- Left Golden Crest / Trophy Emblem -->
   <g transform="translate(46, 36)">
     <circle cx="52" cy="52" r="46" fill="#1C1609" stroke="url(#goldBorder)" stroke-width="2.2"/>
-    <circle cx="52" cy="52" r="38" fill="none" stroke="#FACC15" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+    <circle cx="52" cy="52" r="38" fill="none" stroke="#FACC15" stroke-opacity="0.55" stroke-dasharray="4 3" class="gold-spin"/>
     <path d="M36 36 H68 V49 C68 58 61 65 52 65 C43 65 36 58 36 49 Z" fill="url(#goldText)"/>
     <path d="M36 40 H28 C28 50 32 54 37 54 M68 40 H76 C76 50 72 54 67 54" stroke="#FACC15" stroke-width="3" fill="none" stroke-linecap="round"/>
     <rect x="48" y="64" width="8" height="10" fill="#F59E0B"/>
@@ -76,4 +93,5 @@
     <text x="48" y="84" text-anchor="middle" fill="#FEF08A" font-family="'Segoe UI',Arial,sans-serif" font-size="11" font-weight="700">+1.03%</text>
     <text x="48" y="99" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono',Consolas,monospace" font-size="9.5">CAMX V2</text>
   </g>
+  <g clip-path="url(#goldCardClip)" pointer-events="none"><rect x="0" y="0" width="920" height="176" fill="url(#goldFoilSweep)"/></g>
 </svg>

@@ -1,51 +1,97 @@
 <div align="center">
 
+<!-- HERO LIVE ANIMATED BANNER (PRESERVED) -->
 <a href="https://arshiaseyedjalili.github.io/" title="Play Arshia Seyedjalili's Interactive 3D Resume — Obsidian Neural Atelier">
   <img src="https://github.com/arshiaseyedjalili/arshiaseyedjalili/releases/download/banner-v1/arshia-banner-live.webp" width="100%" alt="Arshia Seyedjalili (عرشیا سیدجلیلی) — ArshiaAi | پسر هوش مصنوعی ایران · From Stars to Artificial Intelligence" />
 </a>
 
-<br />
+<!-- ANIMATED HERO IDENTITY COMMAND DECK (DARK + LIGHT) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/hero-identity.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/hero-identity.svg" />
+  <img src="./assets/motion/dark/hero-identity.svg" width="100%" alt="Arshia Seyedjalili (عرشیا سیدجلیلی · پسر هوش مصنوعی ایران) — ArshiaAi · AI Engineer & Researcher · Co-Founder of Ayandeh.ai · University of Tehran MBA · From Stars to Artificial Intelligence" />
+</picture>
 
-<h1>Arshia Seyedjalili</h1>
-
-<p><strong>عرشیا سیدجلیلی &nbsp;·&nbsp; پسر هوش مصنوعی ایران</strong></p>
-
+<!-- BESPOKE CLICKABLE ANIMATED CTA GLASS PILLS -->
 <p>
-  <code>ArshiaAi</code> &nbsp;·&nbsp; <strong>AI Engineer &amp; Researcher</strong> &nbsp;·&nbsp; University of Tehran MBA<br />
-  <em>From Stars to Artificial Intelligence — Architecting deterministic, research-grade AI systems.</em>
+  <a href="https://arshiaseyedjalili.github.io/" title="Play Interactive 3D WebGL Resume">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-3d-resume.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-3d-resume.svg" />
+      <img src="./assets/motion/dark/cta-3d-resume.svg" width="19%" alt="3D Resume — Play Live" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/arshia-seyedjalili-11b867339" title="Connect on LinkedIn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-linkedin.svg" />
+      <img src="./assets/motion/dark/cta-linkedin.svg" width="19%" alt="LinkedIn — Connect" />
+    </picture>
+  </a>
+  <a href="https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86" title="Fars News National Feature — Iran's AI Boy">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-farsnews.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-farsnews.svg" />
+      <img src="./assets/motion/dark/cta-farsnews.svg" width="19%" alt="Fars News — Iran's AI Boy" />
+    </picture>
+  </a>
+  <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili/discussions" title="Open GitHub Discussions for Feedback and Collaboration">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-discussions.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-discussions.svg" />
+      <img src="./assets/motion/dark/cta-discussions.svg" width="19%" alt="Discussions — Ideas &amp; Lab" />
+    </picture>
+  </a>
+  <a href="mailto:seyedjalili.ai@gmail.com" title="Email Arshia Seyedjalili">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-email.svg" />
+      <img src="./assets/motion/dark/cta-email.svg" width="19%" alt="Direct Mail — Contact" />
+    </picture>
+  </a>
 </p>
 
+<!-- INTERACTIVE PYTHONIC CHAPTER JUMP-BAR -->
 <p>
-  <a href="https://arshiaseyedjalili.github.io/">
-    <img src="https://img.shields.io/badge/3D_RESUME-PLAY_LIVE-00FFCC?style=for-the-badge&logo=webgl&logoColor=00FFCC&labelColor=161B22" alt="Play 3D Interactive Resume" />
-  </a>
-  <a href="https://www.linkedin.com/in/arshia-seyedjalili-11b867339">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-38BDF8?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=161B22" alt="LinkedIn Profile" />
-  </a>
-  <a href="https://farsnews.ir/maryammollakarimi/1779536470705772717/%D8%A7%D8%B2-%D8%AF%D8%A7%D9%86%D8%B4%DA%AF%D8%A7%D9%87-%D8%B9%D9%84%D9%85%DB%8C-%DA%A9%D8%A7%D8%B1%D8%A8%D8%B1%D8%AF%DB%8C-%D8%AA%D8%A7-%D9%BE%D8%B3%D8%B1-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86">
-    <img src="https://img.shields.io/badge/FARS_NEWS-IRAN'S_AI_BOY-FFB84D?style=for-the-badge&labelColor=161B22" alt="Fars News Feature — Iran's AI Boy" />
-  </a>
-  <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili/discussions">
-    <img src="https://img.shields.io/badge/DISCUSSIONS-FEEDBACK_%26_IDEAS-A78BFA?style=for-the-badge&logo=github&logoColor=A78BFA&labelColor=161B22" alt="Open GitHub Discussions for Feedback and Collaboration" />
-  </a>
-  <a href="mailto:seyedjalili.ai@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-34D399?style=for-the-badge&logo=gmail&logoColor=34D399&labelColor=161B22" alt="Email Arshia Seyedjalili" />
-  </a>
+  <sub>
+    <code>import:</code>
+    &nbsp;<a href="#identity"><code>01.identity</code></a>
+    &nbsp;·&nbsp;<a href="#world-3d"><code>02.world_3d</code></a>
+    &nbsp;·&nbsp;<a href="#company"><code>03.ayandeh_ai</code></a>
+    &nbsp;·&nbsp;<a href="#heritage"><code>04.sahifeh</code></a>
+    &nbsp;·&nbsp;<a href="#flagship-systems"><code>05.flagship</code></a>
+    &nbsp;·&nbsp;<a href="#world-records"><code>06.records</code></a>
+    &nbsp;·&nbsp;<a href="#career-sota"><code>07.kernel</code></a>
+    &nbsp;·&nbsp;<a href="#research"><code>08.research</code></a>
+    &nbsp;·&nbsp;<a href="#playground"><code>09.modcraft</code></a>
+    &nbsp;·&nbsp;<a href="#stack"><code>10.stack</code></a>
+    &nbsp;·&nbsp;<a href="#telemetry"><code>11.telemetry</code></a>
+    &nbsp;·&nbsp;<a href="#contributors"><code>12.credits</code></a>
+  </sub>
 </p>
 
-<br />
-
-<!-- MODEL CARD TELEMETRY STRIP & NEURAL ECOSYSTEM TOPOLOGY (2x RETINA STUDIO PANEL) -->
-<a href="#flagship-systems" title="ArshiaAi Model Card & Neural Ecosystem Topology">
+<!-- MODEL CARD TELEMETRY STRIP & NEURAL ECOSYSTEM TOPOLOGY (PRESERVED) -->
+<a href="#flagship-systems" title="ArshiaAi Model Card &amp; Neural Ecosystem Topology">
   <img src="./assets/cards/model-card-topology.png" width="100%" alt="ArshiaAi Model Card Telemetry Strip & Neural Ecosystem Topology — Vision & XAI, Cultural & Speech AI, Quant Finance, RecSys & Platforms" />
 </a>
 
 </div>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/01-identity.svg" width="100%" alt="from arshia_ai import identity as iran_ai_boy" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="identity"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/01-identity.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/01-identity.svg" />
+    <img src="./assets/headers/01-identity.svg" width="100%" alt="from arshia_ai import identity as iran_ai_boy" />
+  </picture>
 </p>
 
 <p>
@@ -58,10 +104,21 @@
 </p>
 </div>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/02-resume-game.svg" width="100%" alt="from arshia_ai.world import interactive_3d_resume" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="world-3d"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/02-resume-game.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/02-resume-game.svg" />
+    <img src="./assets/headers/02-resume-game.svg" width="100%" alt="from arshia_ai.world import interactive_3d_resume" />
+  </picture>
 </p>
 
 <div align="center">
@@ -70,35 +127,59 @@
   </a>
   <br /><br />
   <p>
-    <a href="https://arshiaseyedjalili.github.io/">
-      <img src="https://img.shields.io/badge/ENTER_3D_WORLD-PLAY_NOW_↗-00FFCC?style=for-the-badge&logo=three.js&logoColor=00FFCC&labelColor=161B22" alt="Enter 3D Portfolio World" />
+    <a href="https://arshiaseyedjalili.github.io/" title="Enter 3D Portfolio World">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-enter-3d.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-enter-3d.svg" />
+        <img src="./assets/motion/dark/cta-enter-3d.svg" alt="Enter 3D World — Play Now" />
+      </picture>
     </a>
-    <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili.github.io">
-      <img src="https://img.shields.io/badge/SOURCE-THREE.JS_WEBGL-38BDF8?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=161B22" alt="3D Resume Repository" />
+    &nbsp;&nbsp;
+    <a href="https://github.com/arshiaseyedjalili/arshiaseyedjalili.github.io" title="3D Resume Repository">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-source-3d.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-source-3d.svg" />
+        <img src="./assets/motion/dark/cta-source-3d.svg" alt="Three.js WebGL — View Source" />
+      </picture>
     </a>
   </p>
 </div>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/03-company.svg" width="100%" alt="from arshia_ai.company import AyandehAI as co_founder" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
 </p>
 
-### [Ayandeh.ai](https://github.com/arshiaseyedjalili/Ayandeh.ai) — Co-Founder &amp; AI Education Operating System
+<a id="company"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/03-company.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/03-company.svg" />
+    <img src="./assets/headers/03-company.svg" width="100%" alt="from arshia_ai.company import AyandehAI as co_founder" />
+  </picture>
+</p>
 
 <div align="center">
+  <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai" title="Open Ayandeh.ai Official Showcase &amp; Courses Portal">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/spot-ayandeh.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/spot-ayandeh.svg" />
+      <img src="./assets/motion/dark/spot-ayandeh.svg" width="100%" alt="Ayandeh.ai — Co-Founder & AI Education Operating System" />
+    </picture>
+  </a>
+  <br />
   <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai" title="Open Ayandeh.ai Official Showcase &amp; Courses Portal">
     <img src="./assets/ayandeh-profile-laptop.webp" width="100%" alt="Ayandeh.ai — Neon Brand &amp; Interactive Laptop Showcase" />
   </a>
   <br /><br />
-  <p>
-    <img src="https://img.shields.io/badge/Role-Co--Founder_%26_Architect-FFB84D?style=flat-square&labelColor=161B22" alt="Co-Founder and Architect" />
-    <img src="https://img.shields.io/badge/Platform-Dot--Matrix_Windows_OS-00FFCC?style=flat-square&labelColor=161B22" alt="Dot-Matrix Windows OS" />
-    <img src="https://img.shields.io/badge/Live_Studio-WebRTC_%C2%B7_Skyroom--Grade-38BDF8?style=flat-square&labelColor=161B22" alt="Adaptive WebRTC Live Classroom" />
-    <img src="https://img.shields.io/badge/3D_World-Three.js_Obsidian_Atelier-A78BFA?style=flat-square&labelColor=161B22" alt="Three.js Obsidian Neural Atelier" />
-    <img src="https://img.shields.io/badge/Tutorials-5_Free_Aparat_Workshops-34D399?style=flat-square&labelColor=161B22" alt="5 Free Aparat AI Workshops" />
-  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-ayandeh.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-ayandeh.svg" />
+    <img src="./assets/motion/dark/strip-ayandeh.svg" width="100%" alt="Role Co-Founder · Dot-Matrix Win11 OS · WebRTC Studio · Obsidian Atelier · 5 Free Workshops" />
+  </picture>
   <p>
     <a href="https://github.com/arshiaseyedjalili/Ayandeh.ai"><strong>Explore Repository ↗</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -116,25 +197,41 @@
   <strong>Co-Founder &amp; Principal Architect</strong> of <strong>Ayandeh AI Company &amp; Academy</strong> — building a browser-native <strong>Windows 11 Dot-Matrix AI Education OS</strong> that unifies dual Dark Matte &amp; Architectural Light themes, native RTL/LTR bilingual workspaces, <strong>Flagship Course Commerce</strong> (0–100% ticket discounts, receipt review &amp; 5-tab instructor studios), a <strong>real-time Mail &amp; Teamwork Hub</strong>, an adaptive <strong>WebRTC Live Classroom</strong>, a live <strong>Mentor Leaderboard</strong>, and the embedded <strong>3D Obsidian Neural Atelier</strong>.
 </p>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/03b-pride-meaning.svg" width="100%" alt="from arshia_ai.heritage import SahifehBorhan as soul" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
 </p>
 
-### [Sahifeh Borhan (صحیفه برهان)](https://github.com/arshiaseyedjalili/Sahifeh-Borhan) — The Digital Living Soul of Nahj al-Balagha
+<a id="heritage"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/03b-pride-meaning.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/03b-pride-meaning.svg" />
+    <img src="./assets/headers/03b-pride-meaning.svg" width="100%" alt="from arshia_ai.heritage import SahifehBorhan as soul" />
+  </picture>
+</p>
 
 <div align="center">
+  <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan" title="Open Sahifeh Borhan — Digital Living Soul of Nahj al-Balagha">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/spot-sahifeh.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/spot-sahifeh.svg" />
+      <img src="./assets/motion/dark/spot-sahifeh.svg" width="100%" alt="Sahifeh Borhan (صحیفه برهان) — The Digital Living Soul of Nahj al-Balagha" />
+    </picture>
+  </a>
+  <br />
   <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan" title="Open Sahifeh Borhan — Digital Living Soul of Nahj al-Balagha">
     <img src="./assets/devices/sahifeh-desktop.webp" width="100%" alt="Sahifeh Borhan — Live Studio Showcase on Pro Display XDR" />
   </a>
   <br /><br />
-  <p>
-    <img src="https://img.shields.io/badge/Initiative-National_Cultural_AI-EAB308?style=flat-square&labelColor=161B22" alt="National Cultural AI" />
-    <img src="https://img.shields.io/badge/Architecture-7--Agent_Cognitive_Council-14B8A6?style=flat-square&labelColor=161B22" alt="7-Agent Cognitive Council" />
-    <img src="https://img.shields.io/badge/Providers-11_Local_%26_Cloud_LLMs-00FFCC?style=flat-square&labelColor=161B22" alt="11 Local and Cloud Providers" />
-    <img src="https://img.shields.io/badge/Studio-Next.js_15_%2B_CLI-38BDF8?style=flat-square&labelColor=161B22" alt="Next.js 15 Studio and CLI" />
-  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-sahifeh.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-sahifeh.svg" />
+    <img src="./assets/motion/dark/strip-sahifeh.svg" width="100%" alt="National Cultural AI · 7-Agent Cognitive Council · 11 Local & Cloud LLMs · Next.js 15 + CLI" />
+  </picture>
   <p>
     <a href="https://github.com/arshiaseyedjalili/Sahifeh-Borhan"><strong>Explore Repository ↗</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -157,26 +254,41 @@
   </ul>
 </details>
 
-<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
 
 <a id="flagship-systems"></a>
 <p align="center">
-  <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, TerminlTrader, JsonicTrader" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/03-flagship.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/03-flagship.svg" />
+    <img src="./assets/headers/03-flagship.svg" width="100%" alt="from arshia_ai.flagship import SynapseVec, TerminlTrader, JsonicTrader" />
+  </picture>
 </p>
 
-### 01 · [SynapseVec](https://github.com/arshiaseyedjalili/SynapseVec) — Controllable 12D Mental-Space AI Recommendation Engine
-
 <div align="center">
+  <a href="https://github.com/arshiaseyedjalili/SynapseVec" title="Open SynapseVec on GitHub">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/spot-synapsevec.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/spot-synapsevec.svg" />
+      <img src="./assets/motion/dark/spot-synapsevec.svg" width="100%" alt="01 · SynapseVec — Controllable 12D Mental-Space AI Recommendation Engine" />
+    </picture>
+  </a>
+  <br />
   <a href="https://github.com/arshiaseyedjalili/SynapseVec" title="Open SynapseVec on GitHub">
     <img src="./assets/devices/synapsevec-desktop.webp" width="100%" alt="SynapseVec — Live Workstation Showcase on Pro Display XDR" />
   </a>
   <br /><br />
-  <p>
-    <img src="https://img.shields.io/badge/TypeScript-5.7-38BDF8?style=flat-square&logo=typescript&logoColor=38BDF8&labelColor=161B22" alt="TypeScript 5.7" />
-    <img src="https://img.shields.io/badge/Latency-0.72ms_P95-00FFCC?style=flat-square&labelColor=161B22" alt="0.72ms P95" />
-    <img src="https://img.shields.io/badge/NDCG%405-0.9889-34D399?style=flat-square&labelColor=161B22" alt="NDCG@5 0.9889" />
-    <img src="https://img.shields.io/badge/Core-Zero_LLM_Dependency-A78BFA?style=flat-square&labelColor=161B22" alt="Zero LLM Dependency" />
-  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-synapsevec.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-synapsevec.svg" />
+    <img src="./assets/motion/dark/strip-synapsevec.svg" width="100%" alt="TypeScript 5.7 · 0.72ms P95 · 0.9889 NDCG@5 · Zero-LLM 12D Space" />
+  </picture>
   <p>
     <a href="https://github.com/arshiaseyedjalili/SynapseVec"><strong>Explore Repository ↗</strong></a>
     &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -201,7 +313,7 @@
 
 <br />
 
-<!-- 2-COLUMN BENTO QUANT COCKPIT — BRUSHED TITANIUM FLAGSHIP SMARTPHONES -->
+<!-- 2-COLUMN BENTO QUANT COCKPIT — BRUSHED TITANIUM FLAGSHIP SMARTPHONES (PRESERVED) -->
 <table>
   <tr>
     <!-- LEFT SMARTPHONE: TERMINL-TRADER V4.20 -->
@@ -211,12 +323,11 @@
       </a>
       <br /><br />
       <h3>02 · <a href="https://github.com/arshiaseyedjalili/TERMINL-TRADER">TERMINL TRADER V4.20</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Release-V4.20_Live-22C55E?style=flat-square&labelColor=161B22" alt="Release V4.20 Live" />
-        <img src="https://img.shields.io/badge/3D_Terminal-WebGL_45m_Glass-38BDF8?style=flat-square&labelColor=161B22" alt="WebGL 45m Glass Tunnel" />
-        <img src="https://img.shields.io/badge/Monte_Carlo-60%2C000_Paths-A78BFA?style=flat-square&labelColor=161B22" alt="60,000-Path Monte Carlo" />
-        <img src="https://img.shields.io/badge/Android-Signed_APK_%C2%B7_TLS_1.3-F59E0B?style=flat-square&labelColor=161B22" alt="Signed Android APK TLS 1.3" />
-      </p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-terminl.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-terminl.svg" />
+        <img src="./assets/motion/dark/strip-terminl.svg" width="100%" alt="V4.20 Live · 60K Monte Carlo · ±1ms TLS 1.3" />
+      </picture>
       <p>
         Real-time <strong>FX-10 intraday quantitative workstation</strong> engineered by <strong>Perarin Pars Co. AI Team</strong> (<em>Eng. Reza Afkari · Arshia SeyedJalili · mEYSAmFzT</em>) featuring an interactive <strong>WebGL 3D optical-glass 45-minute execution corridor</strong>, <code>±1ms</code> NTP-synced 1-second <strong>TLS 1.3</strong> telemetry, zero overnight swap (<code>$0.00</code>), persistent <code>20%</code> circuit breaker, and a transparent <strong>60,000-path OOS Monte Carlo validation archive</strong> (<code>+86.75%</code> compounded OOS on the <code>$10k</code> book, <code>0.00%</code> ruin).
       </p>
@@ -245,12 +356,11 @@
       </a>
       <br /><br />
       <h3>03 · <a href="https://github.com/arshiaseyedjalili/JsonicTrader">Jsonic Trader V3.10.0</a></h3>
-      <p>
-        <img src="https://img.shields.io/badge/Release-V3.10.0-00FFCC?style=flat-square&labelColor=161B22" alt="Release V3.10.0" />
-        <img src="https://img.shields.io/badge/Stack-Kotlin_%C2%B7_C%2B%2B17_%C2%B7_Python_%C2%B7_TS-A78BFA?style=flat-square&labelColor=161B22" alt="Polyglot Stack" />
-        <img src="https://img.shields.io/badge/Android_14-Signed_APK-34D399?style=flat-square&labelColor=161B22" alt="Signed Android 14 APK" />
-        <img src="https://img.shields.io/badge/Tests-18%2F18_Passing-38BDF8?style=flat-square&labelColor=161B22" alt="18/18 Tests Passing" />
-      </p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-jsonic.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-jsonic.svg" />
+        <img src="./assets/motion/dark/strip-jsonic.svg" width="100%" alt="V3.10 Polyglot · 18/18 Passing · Android 14 APK" />
+      </picture>
       <p>
         Institutional polyglot quantitative scanner (<strong>Kotlin · C++17 · Python 3.12 · TypeScript</strong>) running a deterministic 6-stage <strong>4H Canonical Elliott Wave Engine</strong>, <strong>Dual-Scale Fibonacci PRZ</strong>, <strong>Leg Power (X = D × S)</strong>, non-repainting <strong>SignalLock</strong> Room v6 ledger, biometric local vault, and custom <strong>Nothing OS Point-and-Line Canvas UI</strong>.
       </p>
@@ -275,10 +385,21 @@
   </tr>
 </table>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.world_records import SkinVec_ISIC2020, CAMX_Intel9343, Negareh_1399" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="world-records"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/04-world-records.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/04-world-records.svg" />
+    <img src="./assets/headers/04-world-records.svg" width="100%" alt="from arshia_ai.records import SkinVec, CAMX, Negareh" />
+  </picture>
 </p>
 
 <table>
@@ -294,23 +415,25 @@
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/SkinVec">SkinVec</a> — Multi-Spectral Edge-AI Dermatology &amp; Cellular Platform</h3>
-      <p>
-        <img src="https://img.shields.io/badge/ISIC_2020-Highest_ResNet_Record-F59E0B?style=flat-square&labelColor=161B22" alt="ISIC 2020 World Record" />
-        <img src="https://img.shields.io/badge/Edge_AI-Real--Time_Local-00FFCC?style=flat-square&labelColor=161B22" alt="Real-Time Edge AI" />
-        <img src="https://img.shields.io/badge/CellGemma-E4B_Bridge-A78BFA?style=flat-square&labelColor=161B22" alt="Google CellGemma E4B" />
-      </p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-skinvec.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-skinvec.svg" />
+        <img src="./assets/motion/dark/strip-skinvec.svg" width="100%" alt="ISIC 2020 Record · Edge Local AI · CellGemma E4B" />
+      </picture>
       <p>
         Magnetically detachable <strong>tri-modal desktop dermatoscope</strong> (Non-Polarized · Cross-Polarized · 365 nm UV-A) paired with privacy-first clinic-side Edge inference, an internally validated <strong>ResNet backbone surpassing global ISIC 2020 benchmarks</strong>, longitudinal healing-velocity vectors, and an in-silico pathway bridge to <strong>Google CellGemma</strong>.
       </p>
       <p>
-        <a href="https://github.com/arshiaseyedjalili/SkinVec"><strong>Explore Repository ↗</strong></a>
+        <a href="https://github.com/arshiaseyedjalili/SkinVec"><strong>Explore Repo ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://arshiaseyedjalili.github.io/SkinVec/"><strong>Live Showcase ↗</strong></a>
         &nbsp;·&nbsp;
         <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/assets/video/SkinVec_Overview.mp4"><strong>Full HD MP4</strong></a>
         &nbsp;·&nbsp;
-        <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>مستندات فارسی</strong></a>
+        <a href="https://github.com/arshiaseyedjalili/SkinVec/blob/main/README.fa.md"><strong>فارسی</strong></a>
       </p>
     </td>
-    <!-- RIGHT SLOT: CAMX — 93.43% Intel Image Classification World Record + Studio Lab Pro Display -->
+    <!-- RIGHT SLOT: CAMX — 93.43% Intel Image Classification World Record (Foil Shimmer Upgrade) + Studio Lab Pro Display -->
     <td width="50%" valign="top">
       <a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece" title="CAMX — 93.43% Intel Image Classification World Record">
         <img src="./assets/cards/camx_intel_gold_record_banner.svg" width="100%" alt="Intel Image Classification 93.43% World Record Banner" />
@@ -321,11 +444,11 @@
       </a>
       <br /><br />
       <h3><a href="https://github.com/arshiaseyedjalili/Extraction-Masterpiece">CAMX (Extraction Masterpiece)</a> — Class-Attentive Mixup &amp; Dynamic Layer Freezing</h3>
-      <p>
-        <img src="https://img.shields.io/badge/INTEL_BENCHMARK-93.43%25_World_Record-F59E0B?style=flat-square&labelColor=161B22" alt="Intel Image Classification 93.43% World Record" />
-        <img src="https://img.shields.io/badge/SOTA_GAIN-+1.03%25_over_92.40%25-00FFCC?style=flat-square&labelColor=161B22" alt="+1.03% over 92.40% Prior Record" />
-        <img src="https://img.shields.io/badge/ORIGIN-Est._Dec_23%2C_2024-A78BFA?style=flat-square&labelColor=161B22" alt="Established December 23, 2024" />
-      </p>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-camx.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-camx.svg" />
+        <img src="./assets/motion/dark/strip-camx.svg" width="100%" alt="93.43% Record · +1.03% Over SOTA · Est. Dec 2024" />
+      </picture>
       <p>
         Initiated <strong>December 23, 2024</strong> — eliminates decision-boundary label fluctuation by uniting online <strong>Class-Attentive Mixup</strong>, an attention-guided <strong>Dynamic Layer Freezing</strong> predictor, and the <strong>Four-Term IGCE-Loss</strong>, achieving <strong>93.43% test accuracy</strong> on Intel Image Classification (<strong>+1.03%</strong> above the prior 92.40% record).
       </p>
@@ -353,17 +476,34 @@
   </tr>
 </table>
 
-<p align="center">
+<div align="center">
   <a href="https://github.com/arshiaseyedjalili/Negareh" title="Negareh — Real-Time Local Persian Voice-to-Vector CTC Pipeline">
     <img src="./assets/cards/negareh-voice-vectorize.webp" width="100%" alt="Negareh Voice-to-Vectorize Loop — 16 kHz Persian Speech to Latent Vectors and 40-Token CTC" />
   </a>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-negareh.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-negareh.svg" />
+    <img src="./assets/motion/dark/strip-negareh.svg" width="100%" alt="1399 SH National First · 315M Wav2Vec2 CTC · 100% Local Offline · CLI & Next.js 15 Studio" />
+  </picture>
+</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
 </p>
 
-<br />
-
-<!-- EDUCATION, CAREER, HONORS & MASTER SOTA LEDGER (2x RETINA PROPOSAL 3 STUDIO PANEL) -->
+<!-- EDUCATION, CAREER, HONORS & MASTER SOTA LEDGER (PRESERVED) -->
+<a id="career-sota"></a>
 <p align="center">
-  <img src="./assets/headers/04c-career-sota.svg" width="100%" alt="from arshia_ai.profile import Education, Career, MasterSOTALedger" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/04c-career-sota.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/04c-career-sota.svg" />
+    <img src="./assets/headers/04c-career-sota.svg" width="100%" alt="from arshia_ai.profile import Education, Career, MasterSOTALedger" />
+  </picture>
 </p>
 
 <div align="center">
@@ -379,10 +519,21 @@
   </sub>
 </p>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/04-research.svg" width="100%" alt="from arshia_ai.research import CAMX, SahifehBorhan, XAI" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="research"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/04-research.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/04-research.svg" />
+    <img src="./assets/headers/04-research.svg" width="100%" alt="from arshia_ai.research import CAMX, SahifehBorhan, XAI" />
+  </picture>
 </p>
 
 | Domain | Research &amp; Work | Key Impact |
@@ -393,10 +544,21 @@
 | **Speech AI** | **[Negareh · Offline Persian ASR](https://github.com/arshiaseyedjalili/Negareh)** · Est. 1399 SH | Iran's first indigenous local Persian speech-to-text model (Supreme Council of Education of Iran) with zero cloud API dependency. |
 | **Financial ML** | **Inversion Paradox** · 2026 | Theoretical &amp; experimental framework analyzing systematic prediction inversion in deep FX models. |
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/04b-dev-fun.svg" width="100%" alt="from arshia_ai.playground import ModCraft as dev_fun" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="playground"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/04b-dev-fun.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/04b-dev-fun.svg" />
+    <img src="./assets/headers/04b-dev-fun.svg" width="100%" alt="from arshia_ai.playground import ModCraft as dev_fun" />
+  </picture>
 </p>
 
 <table>
@@ -412,26 +574,52 @@
   </tr>
 </table>
 
-<br />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-modcraft.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-modcraft.svg" />
+    <img src="./assets/motion/dark/strip-modcraft.svg" width="100%" alt="MC 1.12.2 to 1.21.5+ · Fabric NeoForge Forge · SemVer Mixin SAT · BM25 RAG IDE" />
+  </picture>
+</p>
 
 <p align="center">
-  <img src="./assets/headers/05-stack.svg" width="100%" alt="from arshia_ai.stack import python, linux, docker, vscode, nextjs" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="stack"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/05-stack.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/05-stack.svg" />
+    <img src="./assets/headers/05-stack.svg" width="100%" alt="from arshia_ai.stack import python, linux, docker, vscode, nextjs" />
+  </picture>
 </p>
 
 <div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/AI-Machine_Learning-161B22?style=flat-square&labelColor=00FFCC&logo=scikitlearn&logoColor=0D1117" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/DL-Deep_Learning-161B22?style=flat-square&labelColor=38BDF8&logo=pytorch&logoColor=0D1117" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/CV-Computer_Vision_%26_XAI-161B22?style=flat-square&labelColor=A78BFA&logo=opencv&logoColor=0D1117" alt="Computer Vision and XAI" />
-  <br />
-  <img src="https://img.shields.io/badge/REC-Recommender_Systems-161B22?style=flat-square&labelColor=00FFCC" alt="Recommender Systems" />
-  <img src="https://img.shields.io/badge/LLM-RAG_%26_Agentic_AI-161B22?style=flat-square&labelColor=FFB84D" alt="RAG and Agentic AI" />
-  <img src="https://img.shields.io/badge/QUANT-Quantitative_Systems-161B22?style=flat-square&labelColor=34D399" alt="Quantitative Systems" />
-</p>
+<!-- 6-DOMAIN SYNCHRONIZED ANIMATED TELEMETRY RIBBON -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/strip-domains.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/strip-domains.svg" />
+  <img src="./assets/motion/dark/strip-domains.svg" width="100%" alt="Machine Learning · Deep Learning · Vision & XAI · 12D RecSys · RAG & Agents · Quant Systems" />
+</picture>
 
-<br />
+<br /><br />
 
+<!-- COMPACT PRECOMPUTED 3D GOLDEN-ANGLE SKILL ORBIT RIBBON -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/stack-orbit-ribbon.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/stack-orbit-ribbon.svg" />
+  <img src="./assets/motion/dark/stack-orbit-ribbon.svg" width="100%" alt="3D Golden-Angle Orbit of ArshiaAi Stack: Python 3.12, PyTorch, OpenCV XAI, TypeScript 5.7, Next.js 15, Kotlin, C++17, FastAPI, Three.js WebGL, Ollama vLLM, Docker Linux, 12D RecSys DPP" />
+</picture>
+
+<br /><br />
+
+<!-- PRESERVED SKILLICONS GRID (DARK + LIGHT) -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Cts%2Cnextjs%2Ckotlin%2Ccpp%2Cfastapi%2Cdocker%2Clinux%2Cvscode%2Cgit&theme=dark&perline=12" />
   <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cpytorch%2Copencv%2Cts%2Cnextjs%2Ckotlin%2Ccpp%2Cfastapi%2Cdocker%2Clinux%2Cvscode%2Cgit&theme=light&perline=12" />
@@ -440,10 +628,21 @@
 
 </div>
 
-<br />
-
 <p align="center">
-  <img src="./assets/headers/06-activity.svg" width="100%" alt="from arshia_ai.telemetry import contribution_snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="telemetry"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/06-activity.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/06-activity.svg" />
+    <img src="./assets/headers/06-activity.svg" width="100%" alt="from arshia_ai.telemetry import contribution_snake, analytics" />
+  </picture>
 </p>
 
 <div align="center">
@@ -470,24 +669,46 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arshiaseyedjalili&theme=github_dark" height="162" alt="Arshia Seyedjalili Repositories per Language" />
 </p>
 
-<br />
+</div>
 
 <p align="center">
-  <img src="./assets/headers/07-contributors.svg" width="100%" alt="from arshia_ai.credits import mEYSAmFzT as design_partner" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/divider-trace.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/divider-trace.svg" />
+    <img src="./assets/motion/dark/divider-trace.svg" width="100%" alt="" />
+  </picture>
+</p>
+
+<a id="contributors"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/headers/07-contributors.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/headers/light/07-contributors.svg" />
+    <img src="./assets/headers/07-contributors.svg" width="100%" alt="from arshia_ai.credits import mEYSAmFzT as design_partner" />
+  </picture>
 </p>
 
 <div align="center">
   <a href="https://github.com/mEYSAmFzT" title="Visit mEYSAmFzT on GitHub — Profile Visual Design Contributor">
-    <img src="./assets/cards/contributor-meysamfzt.png" width="100%" alt="mEYSAmFzT — Profile Visual Design & Showcase Contributor" />
+    <img src="./assets/cards/contributor-meysamfzt.png" width="100%" alt="mEYSAmFzT — Profile Visual Design &amp; Showcase Contributor" />
   </a>
+  <br /><br />
   <p>
-    <a href="https://github.com/mEYSAmFzT">
-      <img src="https://img.shields.io/badge/GITHUB-@mEYSAmFzT-00FFCC?style=flat-square&logo=github&logoColor=00FFCC&labelColor=161B22" alt="mEYSAmFzT on GitHub" />
+    <a href="https://github.com/mEYSAmFzT" title="mEYSAmFzT on GitHub">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-meysam-gh.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-meysam-gh.svg" />
+        <img src="./assets/motion/dark/cta-meysam-gh.svg" alt="@mEYSAmFzT — GitHub Profile" />
+      </picture>
     </a>
-    <a href="https://meysamfzt.github.io">
-      <img src="https://img.shields.io/badge/PORTFOLIO-meysamfzt.github.io-A78BFA?style=flat-square&logo=googlechrome&logoColor=A78BFA&labelColor=161B22" alt="mEYSAmFzT Portfolio" />
+    &nbsp;&nbsp;
+    <a href="https://meysamfzt.github.io" title="mEYSAmFzT Portfolio">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/cta-meysam-web.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/cta-meysam-web.svg" />
+        <img src="./assets/motion/dark/cta-meysam-web.svg" alt="Portfolio — meysamfzt.github.io" />
+      </picture>
     </a>
-    <img src="https://img.shields.io/badge/CONTRIBUTION-Profile_Visual_Design-FFB84D?style=flat-square&labelColor=161B22" alt="Profile Visual Design Contributor" />
   </p>
 </div>
 
@@ -506,15 +727,11 @@
       <a href="https://github.com/arshiaseyedjalili/ModCraft/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><strong>ModCraft Good First Issues ↗</strong></a>
     </sub>
   </p>
-</div>
 
-<br />
-
-<p>
-  <em><code>From Stars to Artificial Intelligence.</code> — <strong>Arshia Seyedjalili</strong> (<code>ArshiaAi</code>)</em>
-</p>
-<p dir="rtl">
-  <sub><strong>عرشیا سیدجلیلی</strong> · <strong>پسر هوش مصنوعی ایران</strong></sub>
-</p>
-
+  <!-- ANIMATED "FROM STARS TO ARTIFICIAL INTELLIGENCE" CONSTELLATION FOOTER -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/motion/dark/footer-stars-ai.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/motion/light/footer-stars-ai.svg" />
+    <img src="./assets/motion/dark/footer-stars-ai.svg" width="100%" alt="From Stars to Artificial Intelligence — Arshia Seyedjalili (ArshiaAi · عرشیا سیدجلیلی · پسر هوش مصنوعی ایران)" />
+  </picture>
 </div>

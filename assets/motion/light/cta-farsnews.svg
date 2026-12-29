@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 174 48" width="174" height="48" role="img" aria-labelledby="cta_farsnews_l-t">
+  <title id="cta_farsnews_l-t">FARS NEWS — IRAN'S AI BOY ↗</title>
+  <defs>
+    <linearGradient id="cta_farsnews_l-bg" x1="0" y1="0" x2="174" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <linearGradient id="cta_farsnews_l-glint" x1="0" y1="0" x2="60" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D97706" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-90 0" to="264 0" dur="5.8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="cta_farsnews_l-clip"><rect x="1" y="1" width="172" height="46" rx="11"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace; }
+      .sans { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif; }
+      .pulse-soft { animation: psoft 2.6s ease-in-out infinite; }
+      .spin-soft { animation: floaty 4.2s ease-in-out infinite; }
+      @keyframes psoft { 0%,100%{opacity:0.55} 50%{opacity:1} }
+      @keyframes floaty { 0%,100%{transform:translate(24px,24px)} 50%{transform:translate(24px,22px)} }
+      
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+    </style>
+  </defs>
+  <rect width="174" height="48" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="172" height="46" rx="11" fill="url(#cta_farsnews_l-bg)" stroke="#D97706" stroke-opacity="0.58" stroke-width="1.2"/>
+  <g clip-path="url(#cta_farsnews_l-clip)">
+    <rect x="0" y="0" width="174" height="48" fill="url(#cta_farsnews_l-glint)"/>
+  </g>
+  
+      <g transform="translate(24, 24)" class="pulse-soft">
+        <circle cx="0" cy="0" r="10" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.6" stroke-width="1.2"/>
+        <path d="M0 -7 L1.9 -1.9 L7 0 L1.9 1.9 L0 7 L-1.9 1.9 L-7 0 L-1.9 -1.9 Z" fill="#D97706"/>
+      </g>
+  <text x="44" y="21" class="mono" font-size="11" font-weight="700" fill="#0F172A">FARS NEWS</text>
+  <text x="44" y="36" class="mono" font-size="9.5" font-weight="600" fill="#D97706">IRAN'S AI BOY ↗</text>
+</svg>

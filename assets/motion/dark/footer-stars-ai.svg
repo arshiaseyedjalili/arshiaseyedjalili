@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 132" width="100%" role="img" aria-labelledby="ftr_d-t">
+  <title id="ftr_d-t">From Stars to Artificial Intelligence — Arshia Seyedjalili (ArshiaAi · عرشیا سیدجلیلی)</title>
+  <defs>
+    <linearGradient id="ftr_d-bg" x1="0" y1="0" x2="920" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1C"/>
+      <stop offset="50%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#101829"/>
+    </linearGradient>
+    <pattern id="ftr_d-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#38BDF8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="ftr_d-clip"><rect x="1" y="1" width="918" height="130" rx="14"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace; }
+      .sans { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif; }
+      .tw { animation: ftw 3.2s ease-in-out infinite; }
+      .tw0 { animation-delay: 0s; } .tw1 { animation-delay: -0.8s; } .tw2 { animation-delay: -1.6s; } .tw3 { animation-delay: -2.4s; }
+      @keyframes ftw { 0%,100%{opacity:0.25} 50%{opacity:1} }
+      
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+    </style>
+  </defs>
+  <rect width="920" height="132" fill="#0D1117"/>
+  <rect x="1" y="1" width="918" height="130" rx="14" fill="url(#ftr_d-bg)" stroke="#1F2A3E" stroke-width="1.2"/>
+  <g clip-path="url(#ftr_d-clip)"><rect x="0" y="0" width="920" height="132" fill="url(#ftr_d-dots)"/></g>
+  
+    <polyline points="68,36 134,66 198,28 268,54" fill="none" stroke="#00FFCC" stroke-opacity="0.34" stroke-width="1.15"/>
+    <polyline points="652,54 722,28 786,66 852,36" fill="none" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1.15"/>
+  <circle cx="68" cy="36" r="2.5" fill="#00FFCC" class="tw tw0"/><circle cx="134" cy="66" r="1.7" fill="#00FFCC" class="tw tw1"/><circle cx="198" cy="28" r="2.5" fill="#00FFCC" class="tw tw2"/><circle cx="268" cy="54" r="1.7" fill="#00FFCC" class="tw tw3"/><circle cx="652" cy="54" r="2.5" fill="#FFB84D" class="tw tw0"/><circle cx="722" cy="28" r="1.7" fill="#FFB84D" class="tw tw1"/><circle cx="786" cy="66" r="2.5" fill="#FFB84D" class="tw tw2"/><circle cx="852" cy="36" r="1.7" fill="#FFB84D" class="tw tw3"/>
+  <text x="460" y="45" text-anchor="middle" class="mono" font-size="14.5" font-weight="700" fill="#00FFCC">
+    "From Stars to Artificial Intelligence."
+  </text>
+  <text x="460" y="72" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">
+    Arshia Seyedjalili <tspan fill="#94A3B8" font-weight="500">(ArshiaAi)</tspan>
+  </text>
+  <text x="460" y="98" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#FFB84D">
+    عرشیا سیدجلیلی  ·  پسر هوش مصنوعی ایران
+  </text>
+  <text x="460" y="117" text-anchor="middle" class="mono" font-size="9.5" fill="#64748B">
+    EOF // arshia_ai.__main__ · Tehran, Iran
+  </text>
+</svg>

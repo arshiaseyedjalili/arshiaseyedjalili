@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 18" width="100%" aria-hidden="true">
+  <defs>
+    <linearGradient id="div_l-ln" x1="0" y1="0" x2="920" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="20%" stop-color="#CBD5E1"/>
+      <stop offset="50%" stop-color="#0D9488" stop-opacity="0.55"/>
+      <stop offset="80%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <style>
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+  </defs>
+  <rect width="920" height="18" fill="#FFFFFF"/>
+  <line x1="20" y1="9" x2="900" y2="9" stroke="url(#div_l-ln)" stroke-width="1.2"/>
+  <circle cx="460" cy="9" r="2.2" fill="#0D9488" opacity="0.65"/>
+  <rect x="-80" y="7.5" width="72" height="3" rx="1.5" fill="#0D9488" opacity="0.88">
+    <animate attributeName="x" from="-80" to="940" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

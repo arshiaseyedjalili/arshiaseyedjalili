@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 58" width="100%" role="img" aria-labelledby="spot_ayandeh_d-t">
+  <title id="spot_ayandeh_d-t">Ayandeh.ai — AI Education Operating System — LIVE: AYANDEH.BOXD.SH ↗</title>
+  <defs>
+    <linearGradient id="spot_ayandeh_d-bg" x1="0" y1="0" x2="920" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A0F1C"/>
+      <stop offset="100%" stop-color="#101829"/>
+    </linearGradient>
+    <linearGradient id="spot_ayandeh_d-sheen" x1="0" y1="0" x2="180" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFB84D" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFB84D" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#FFB84D" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-220 0" to="1120 0" dur="7.4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="spot_ayandeh_d-clip"><rect x="1" y="1" width="918" height="56" rx="12"/></clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code','SFMono-Regular',Consolas,Menlo,monospace; }
+      .sans { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif; }
+      .pl { animation: sppl 2.4s ease-in-out infinite; }
+      @keyframes sppl { 0%,100%{opacity:0.42} 50%{opacity:1} }
+      
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+
+    </style>
+  </defs>
+  <rect width="920" height="58" fill="#0D1117"/>
+  <rect x="1" y="1" width="918" height="56" rx="12" fill="url(#spot_ayandeh_d-bg)" stroke="#FFB84D" stroke-opacity="0.48" stroke-width="1.2"/>
+  <g clip-path="url(#spot_ayandeh_d-clip)">
+    <rect x="0" y="0" width="920" height="58" fill="url(#spot_ayandeh_d-sheen)"/>
+  </g>
+
+  <!-- Left Category Tag -->
+  <rect x="14" y="15" width="160" height="28" rx="8" fill="#2D1E08" stroke="#FFB84D" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="25" cy="29" r="3" fill="#FFB84D" class="pl"/>
+  <text x="99" y="33" text-anchor="middle" class="mono" font-size="10.2" font-weight="700" fill="#FFB84D">COMPANY · CO-FOUNDER</text>
+
+  <!-- Project Title + Optional Persian Subtitle -->
+  <text x="190" y="27" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Ayandeh.ai — AI Education Operating System</text>
+  <text x="190" y="45" class="sans" font-size="11.5" font-weight="600" fill="#94A3B8">Dot-Matrix Windows 11 AI OS · Adaptive WebRTC Classroom · Embedded 3D Atelier</text>
+
+  <!-- Right Live Proof / CTA Badge -->
+  <rect x="716" y="14" width="188" height="30" rx="15" fill="#2D1E08" stroke="#FFB84D" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="810" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFB84D">LIVE: AYANDEH.BOXD.SH ↗</text>
+</svg>
