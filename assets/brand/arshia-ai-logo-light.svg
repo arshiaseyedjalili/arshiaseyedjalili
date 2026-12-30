@@ -1,37 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 240" width="720" height="240" role="img" aria-label="arshiaseyedjalili 2026 semantic architectural logotype">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 164" width="100%" role="img" aria-labelledby="arshia_h_l-t">
+  <title id="arshia_h_l-t">ArshiaAi — Projects Before 2027 · From Stars to Artificial Intelligence</title>
   <defs>
-    <linearGradient id="bg-arshiaseyedjalili" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAF9F6"/>
-      <stop offset="100%" stop-color="#F2EFE9"/>
+    <linearGradient id="arshia_h_l-card" x1="0" y1="0" x2="540" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
-    <linearGradient id="gold-arshiaseyedjalili" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D4A017"/>
-      <stop offset="48%" stop-color="#9A6B06"/>
-      <stop offset="100%" stop-color="#6B4703"/>
+    
+    <linearGradient id="arshia_h_l-a-grad" x1="34" y1="26" x2="166" y2="168" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="48%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0369A1"/>
     </linearGradient>
+    <linearGradient id="arshia_h_l-orbit-grad" x1="-88" y1="12" x2="88" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="45%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <radialGradient id="arshia_h_l-aura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00FFD5" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#00B8FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00B8FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="arshia_h_l-star-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#06B6D4" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00FFD5" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .sans { font-family: 'Segoe UI',-apple-system,BlinkMacSystemFont,Roboto,Helvetica,Arial,sans-serif; }
+      .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace; }
+    </style>
   </defs>
-  <rect width="720" height="240" fill="url(#bg-arshiaseyedjalili)"/>
+  <rect width="540" height="164" fill="#FFFFFF"/>
+  <rect x="2" y="2" width="536" height="160" rx="18" fill="url(#arshia_h_l-card)" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Banner Signature 'A' Orbital Star Emblem -->
   
-  <g transform="translate(56, 60)">
+  <g transform="translate(16,12) scale(0.72)">
+    <!-- Subtle ambient aura behind the A (dark mode) -->
     
-        <!-- Outer precision astrolabe ring with 10 calibrated gold ticks (1 per flagship invention) -->
-        <circle cx="60" cy="60" r="52" fill="none" stroke="#0B0B0D" stroke-opacity="0.32" stroke-width="1.5"/>
-        <path d="M 60 8 A 52 52 0 1 1 20 93" fill="none" stroke="url(#gold-arshiaseyedjalili)" stroke-width="3.2" stroke-linecap="round"/>
-        <line x1="60.0" y1="16.0" x2="60.0" y2="8.0" stroke="url(#gold-arshiaseyedjalili)" stroke-width="2.4"/><line x1="85.9" y1="24.4" x2="90.6" y2="17.9" stroke="url(#gold-arshiaseyedjalili)" stroke-width="1.3"/><line x1="101.8" y1="46.4" x2="109.5" y2="43.9" stroke="url(#gold-arshiaseyedjalili)" stroke-width="2.4"/><line x1="101.8" y1="73.6" x2="109.5" y2="76.1" stroke="url(#gold-arshiaseyedjalili)" stroke-width="1.3"/><line x1="85.9" y1="95.6" x2="90.6" y2="102.1" stroke="url(#gold-arshiaseyedjalili)" stroke-width="2.4"/><line x1="60.0" y1="104.0" x2="60.0" y2="112.0" stroke="url(#gold-arshiaseyedjalili)" stroke-width="1.3"/><line x1="34.1" y1="95.6" x2="29.4" y2="102.1" stroke="url(#gold-arshiaseyedjalili)" stroke-width="2.4"/><line x1="18.2" y1="73.6" x2="10.5" y2="76.1" stroke="url(#gold-arshiaseyedjalili)" stroke-width="1.3"/><line x1="18.2" y1="46.4" x2="10.5" y2="43.9" stroke="url(#gold-arshiaseyedjalili)" stroke-width="2.4"/><line x1="34.1" y1="24.4" x2="29.4" y2="17.9" stroke="url(#gold-arshiaseyedjalili)" stroke-width="1.3"/>
-        <!-- Chiseled Solid Architectural A-Monolith whose central negative-space slit forms the letter I -->
-        <polygon points="60,22 92,92 75,92 60,56 45,92 28,92" fill="#0B0B0D"/>
-        <!-- Negative-space precision vertical pillar 'I' + gold focal bar -->
-        <rect x="57" y="48" width="6" height="44" fill="#FAF9F6"/>
-        <rect x="58" y="62" width="4" height="28" fill="url(#gold-arshiaseyedjalili)"/>
-        <circle cx="60" cy="52" r="4.2" fill="url(#gold-arshiaseyedjalili)"/>
+
+    <!-- BACK ARC of the tilted planetary orbit (passes BEHIND the A) -->
+    <g transform="translate(104, 110) rotate(-28)">
+      <path d="M -86 0 A 86 29 0 0 1 86 0"
+            fill="none" stroke="#0F766E" stroke-width="4.2" stroke-linecap="round" opacity="0.58"/>
+    </g>
+
+    <!-- MAIN GEOMETRIC 'A' MONOGRAM (open bottom, flat crown, crisp bevel legs) -->
+    <!-- Outer silhouette minus inner triangle -->
+    <path d="M 88 26 L 112 26 L 166 168 L 138 168 L 100 62 L 62 168 L 34 168 Z"
+          fill="url(#arshia_h_l-a-grad)"/>
+
+    <!-- Subtle bright right-crown prism facet matching the banner highlight -->
+    <path d="M 96 26 L 112 26 L 133 82 L 100 62 Z"
+          fill="#5EEAD4" opacity="0.32"/>
+
+    <!-- Depth undercut right where the foreground orbital swoosh crosses in front of the A -->
+    <g transform="translate(104, 110) rotate(-28)">
+      <path d="M -84 2 C -46 36, 46 36, 84 2"
+            fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" opacity="0.88"/>
+    </g>
+
+    <!-- FRONT CALLIGRAPHIC SWOOSH of the tilted orbit (passes IN FRONT of the A) -->
+    <g transform="translate(104, 110) rotate(-28)">
+      <path d="M -86 -1
+               C -90 22, -40 37, 6 35
+               C 50 33, 89 15, 86 -2
+               C 83 8, 48 22, 4 24
+               C -40 26, -79 14, -86 -1 Z"
+            fill="url(#arshia_h_l-orbit-grad)"/>
+      <!-- Specular ridge highlight along center of foreground swoosh -->
+      <path d="M -52 21 C -18 31, 24 30, 58 17"
+            fill="none" stroke="#CCFBF1" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+    </g>
+
+    <!-- ICONIC 4-POINT GLOWING STAR FLARE AT UPPER-RIGHT SHOULDER -->
+    <g transform="translate(151, 44)">
+      <circle cx="0" cy="0" r="24" fill="url(#arshia_h_l-star-halo)"/>
+      <!-- Subtle diagonal diffraction rays -->
+      <path d="M -11 -11 L 0 -2 L 11 -11 L 2 0 L 11 11 L 0 2 L -11 11 L -2 0 Z"
+            fill="#06B6D4" opacity="0.45"/>
+      <!-- Razor-sharp primary 4-point star cross -->
+      <path d="M 0 -30 L 3.4 -3.4 L 26 0 L 3.4 3.4 L 0 30 L -3.4 3.4 L -26 0 L -3.4 -3.4 Z"
+            fill="#0284C7"/>
+      <circle cx="0" cy="0" r="5.2" fill="#FFFFFF"/>
+    </g>
   </g>
-  <g transform="translate(216, 0)">
-    
-        <text x="0" y="128" fill="#0B0B0D" font-family="'Bricolage Grotesque', sans-serif" font-size="48" font-weight="700" letter-spacing="5">ARSHIA</text>
-        <text x="236" y="128" fill="url(#gold-arshiaseyedjalili)" font-family="'Bricolage Grotesque', sans-serif" font-size="48" font-weight="600" letter-spacing="5">AI</text>
-        <!-- Custom golden ligature bridge between final A and I -->
-        <line x1="224" y1="114" x2="244" y2="114" stroke="url(#gold-arshiaseyedjalili)" stroke-width="3"/>
-        <line x1="0" y1="146" x2="420" y2="146" stroke="#0B0B0D" stroke-opacity="0.16" stroke-width="1"/>
-        <text x="0" y="170" fill="#52525B" font-family="'JetBrains Mono', monospace" font-size="10.5" letter-spacing="1.9">GITHUB.COM/ARSHIASEYEDJALILI · 10 INVENTIONS</text>
-  </g>
+  <!-- Divider Hairline -->
+  <line x1="176" y1="30" x2="176" y2="134" stroke="#CBD5E1" stroke-width="1.2"/>
+  <!-- Typography Lockup -->
+  <text x="198" y="74" class="sans" font-size="42" font-weight="800" letter-spacing="1.8" fill="#0F172A">ARSHIA<tspan fill="#0D9488">AI</tspan></text>
+  <!-- Projects Before 2027 Pill -->
+  <rect x="198" y="88" width="236" height="26" rx="13" fill="#CCFBF1" stroke="#0D9488" stroke-opacity="0.55" stroke-width="1"/>
+  <circle cx="213" cy="101" r="3.2" fill="#0D9488"/>
+  <text x="224" y="105" class="mono" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#0F766E">PROJECTS BEFORE 2027</text>
+  <text x="198" y="134" class="mono" font-size="10.8" font-weight="600" letter-spacing="0.7" fill="#475569">FROM STARS TO ARTIFICIAL INTELLIGENCE</text>
 </svg>
