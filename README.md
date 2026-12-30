@@ -75,6 +75,24 @@
   <img src="./assets/cards/model-card-topology.png" width="100%" alt="ArshiaAi Model Card Telemetry Strip & Neural Ecosystem Topology — Vision & XAI, Cultural & Speech AI, Quant Finance, RecSys & Platforms" />
 </a>
 
+<br /><br />
+
+<!-- 2026 SEMANTIC MASTER IDENTITY & 10-INVENTION WATCHTOWER OVERTURE SHOWREEL -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/brand/arshia-ai-logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/brand/arshia-ai-logo-light.svg" />
+  <img src="./assets/brand/arshia-ai-logo-dark.svg" width="460" alt="ArshiaAi — 2026 Semantic Architectural Logotype (10-Invention Astrolabe Seal)" />
+</picture>
+
+<br /><br />
+
+<a href="./assets/video/arshia-ai-watchtower-showreel.mp4" title="Watch the Full HD 10-Invention Watchtower Master Overture (MP4 with Foley Sound Design)">
+  <img src="./assets/video/arshia-ai-watchtower-preview.webp" width="100%" alt="ArshiaAi — 10-Invention Continuous Watchtower Mechanism Showreel" />
+</a>
+<p>
+  <sub>🎬 <strong>10-Invention Watchtower Master Showreel</strong> — <a href="./assets/video/arshia-ai-watchtower-showreel.mp4"><strong>Watch / Download Full HD MP4 (with Stereo Foley Sound) ↗</strong></a> &nbsp;·&nbsp; <a href="./assets/brand/arshia-ai-astrolabe-banner.png"><strong>Sovereign Astrolabe Banner ↗</strong></a></sub>
+</p>
+
 </div>
 
 <p align="center">
@@ -471,7 +489,7 @@
       </a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/arshiaseyedjalili/Negareh">Negareh (نگاره)</a></strong> &nbsp;·&nbsp; <code>1399 SH · National First</code> &nbsp;—&nbsp; Iran's first indigenous local offline Persian Speech-to-Text model commissioned by the Supreme Council of Education of Iran (315M Wav2Vec2-XLSR-53 CTC, CLI &amp; Next.js 15 Studio). &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh/blob/main/README.fa.md"><strong>فارسی</strong></a>
+      <strong><a href="https://github.com/arshiaseyedjalili/Negareh">Negareh (نگاره)</a></strong> &nbsp;·&nbsp; <code>1399 SH · National First</code> &nbsp;—&nbsp; Iran's first indigenous local offline Persian Speech-to-Text model commissioned by the Supreme Council of Education of Iran (315M Wav2Vec2-XLSR-53 CTC, CLI &amp; Next.js 15 Studio). &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh/blob/main/assets/video/negareh-intro.mp4"><strong>Watchtower MP4</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/Negareh/blob/main/README.fa.md"><strong>فارسی</strong></a>
     </td>
   </tr>
 </table>
@@ -569,7 +587,7 @@
       </a>
     </td>
     <td valign="middle">
-      <strong><a href="https://github.com/arshiaseyedjalili/ModCraft">ModCraft v2.0</a></strong> &nbsp;·&nbsp; <code>MC 1.12.2 → 1.21.5+</code> &nbsp;—&nbsp; Universal multi-version Minecraft mod engineering platform across Fabric, NeoForge, Forge &amp; Quilt with SemVer/Mixin SAT auditing, BM25 RAG, CLI &amp; Next.js 15 Forge IDE. &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft/blob/main/README.fa.md"><strong>فارسی</strong></a>
+      <strong><a href="https://github.com/arshiaseyedjalili/ModCraft">ModCraft v2.0</a></strong> &nbsp;·&nbsp; <code>MC 1.12.2 → 1.21.5+</code> &nbsp;—&nbsp; Universal multi-version Minecraft mod engineering platform across Fabric, NeoForge, Forge &amp; Quilt with SemVer/Mixin SAT auditing, BM25 RAG, CLI &amp; Next.js 15 Forge IDE. &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft"><strong>Repo ↗</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft/blob/main/assets/video/modcraft-intro.mp4"><strong>Watchtower MP4</strong></a> &nbsp;·&nbsp; <a href="https://github.com/arshiaseyedjalili/ModCraft/blob/main/README.fa.md"><strong>فارسی</strong></a>
     </td>
   </tr>
 </table>
