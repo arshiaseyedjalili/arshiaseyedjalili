@@ -535,6 +535,25 @@ const PYTHON_HEADERS = [
     tokens: [['kw', 'from '], ['mod', 'arshia_ai.telemetry '], ['kw', 'import '], ['emerald', 'contribution_snake'], ['muted', ', '], ['sky', 'analytics']] },
   { file: '07-contributors', cell: '12', comment: '# 12 · CREDITS', accent1: 'cyan', accent2: 'amber', glyph: 'rings',
     tokens: [['kw', 'from '], ['mod', 'arshia_ai.credits '], ['kw', 'import '], ['cyan', 'mEYSAmFzT '], ['kw', 'as '], ['amber', 'design_partner']] },
+  // Proposal 2 — Sequential 9-Chapter Bento Watchtower Grid Headers (In[01]..In[09])
+  { file: 'bento-01-worlds', cell: '01', comment: '# 01 · WORLDS & OS', accent1: 'cyan', accent2: 'amber', glyph: 'cube',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.worlds '], ['kw', 'import '], ['cyan', 'Resume3D'], ['muted', ', '], ['amber', 'AyandehAI']] },
+  { file: 'bento-02-heritage', cell: '02', comment: '# 02 · HERITAGE', accent1: 'amber', accent2: 'emerald', glyph: 'heptagram',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.heritage '], ['kw', 'import '], ['amber', 'SahifehBorhan'], ['muted', ', '], ['sky', 'Negareh']] },
+  { file: 'bento-03-flagship', cell: '03', comment: '# 03 · FLAGSHIP', accent1: 'cyan', accent2: 'emerald', glyph: 'bars',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.flagship '], ['kw', 'import '], ['cyan', 'SynapseVec'], ['muted', ', '], ['emerald', 'TerminlTrader'], ['muted', ', '], ['amber', 'JsonicTrader']] },
+  { file: 'bento-04-records', cell: '04', comment: '# 04 · RECORDS', accent1: 'amber', accent2: 'emerald', glyph: 'crown',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.records '], ['kw', 'import '], ['amber', 'SkinVec'], ['muted', ', '], ['cyan', 'CAMX'], ['muted', ', '], ['emerald', 'ModCraft']] },
+  { file: 'bento-05-identity', cell: '05', comment: '# 05 · IDENTITY', accent1: 'cyan', accent2: 'sky', glyph: 'ekg',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai '], ['kw', 'import '], ['cyan', 'identity '], ['kw', 'as '], ['amber', 'iran_ai_boy']] },
+  { file: 'bento-06-kernel', cell: '06', comment: '# 06 · KERNEL', accent1: 'violet', accent2: 'cyan', glyph: 'ledger',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.profile '], ['kw', 'import '], ['sky', 'Education'], ['muted', ', '], ['emerald', 'Career'], ['muted', ', '], ['amber', 'MasterSOTALedger']] },
+  { file: 'bento-07-stack', cell: '07', comment: '# 07 · STACK', accent1: 'sky', accent2: 'cyan', glyph: 'atom',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.stack '], ['kw', 'import '], ['cyan', 'python'], ['muted', ', '], ['sky', 'linux'], ['muted', ', '], ['violet', 'docker'], ['muted', ', '], ['emerald', 'vscode'], ['muted', ', '], ['amber', 'nextjs']] },
+  { file: 'bento-08-telemetry', cell: '08', comment: '# 08 · TELEMETRY', accent1: 'emerald', accent2: 'cyan', glyph: 'snake',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.telemetry '], ['kw', 'import '], ['emerald', 'contribution_snake'], ['muted', ', '], ['sky', 'analytics']] },
+  { file: 'bento-09-credits', cell: '09', comment: '# 09 · CREDITS', accent1: 'cyan', accent2: 'amber', glyph: 'rings',
+    tokens: [['kw', 'from '], ['mod', 'arshia_ai.credits '], ['kw', 'import '], ['cyan', 'mEYSAmFzT '], ['kw', 'as '], ['amber', 'design_partner']] },
 ];
 
 function buildPythonHeader(h, mode) {
@@ -1063,6 +1082,38 @@ function main() {
         { k: '4 LOADERS', v: 'Fabric · NeoForge', acc: 'cyan' },
         { k: 'AUDIT', v: 'SemVer / Mixin SAT', acc: 'violet' },
         { k: 'RAG', v: 'BM25 + Next.js IDE', acc: 'sky' },
+      ],
+    },
+    {
+      slug: '3dworld-bento', w: 440,
+      items: [
+        { k: 'THREE.JS', v: 'WEBGL', acc: 'cyan' },
+        { k: '3D', v: 'RESUME', acc: 'violet' },
+        { k: 'LIVE', v: 'PAGES', acc: 'emerald' },
+      ],
+    },
+    {
+      slug: 'ayandeh-bento', w: 440,
+      items: [
+        { k: 'ROLE', v: 'CO-FOUNDER', acc: 'amber' },
+        { k: 'OS', v: 'WIN11 DOT', acc: 'cyan' },
+        { k: 'LIVE', v: 'WEBRTC', acc: 'sky' },
+      ],
+    },
+    {
+      slug: 'sahifeh-bento', w: 440,
+      items: [
+        { k: 'COUNCIL', v: '7 AGENTS', acc: 'amber' },
+        { k: 'LLMs', v: '11 BACKENDS', acc: 'emerald' },
+        { k: 'STUDIO', v: 'NEXT 15', acc: 'cyan' },
+      ],
+    },
+    {
+      slug: 'negareh-bento', w: 440,
+      items: [
+        { k: '1399 SH', v: '1ST ASR', acc: 'amber' },
+        { k: '315M', v: 'WAV2VEC2', acc: 'sky' },
+        { k: '100%', v: 'OFFLINE', acc: 'emerald' },
       ],
     },
     {
